@@ -1,10 +1,11 @@
-- https://twitter.com/FlawInTheMatrix/status/1605539877910560769
-- Index Futures Thread
-- Opening Range
+## Index Futures Thread
+### https://twitter.com/FlawInTheMatrix/status/1605539877910560769
+
+#### Opening Range
     - Basics and Opening Range
         - When we have a very one-sided range overextended we generally look for the high or low to be violated later in the day. The extension gives us something to trade back into.
 
-- AM Trend
+#### AM Trend
     - Combine with HTF Bias finding our draw on liquidity, we ask what did London do? 
     - Are we likely to see a reverse or continuation
     - AM SMT Divergence
@@ -20,7 +21,7 @@
                 - When Institutional Order Flow is Bearish = Compare Highs.
                     - One index will fail to confirm Higher Highs in all three.
 
-- PM Trend
+#### PM Trend
     - Note NY Lunch is considered 12am-1pm, but can also be 11-2 depending on market conditions.
     - If the AM session was fast price action, expect a consolidation or retracement during lunch.
     - PM = AM continuation or reversal.
@@ -44,7 +45,7 @@
                 - When Institutional Order Flow is Bearish = Compare Highs.
                     - One index will fail to confirm Higher Highs in all three.   
 
-- Intraday Profiles
+#### Intraday Profiles
     - These work in both directions bullish and bearish just reverse the profile in your head.
     - Use in conjunction with HTF bias and Order Flow (daily/4hr)
     -  Two Session Up Close
@@ -62,7 +63,7 @@
             OR
             - Drops into FV Discount Array then rally into close.
         
-    - AM Rally PM Reversal
+    ##### AM Rally PM Reversal
         - Institutional Order Flow: Bull - Under HTF Prem PDA.
         - AM Trend
             - Index SMT On Lows.
@@ -79,7 +80,7 @@
         - PM Trend can resume higher if AM Session Discount = HTF
 
 
-    - Consolidation AM Decline PM Rally
+    ##### Consolidation AM Decline PM Rally
         - Institutional Order Flow: Neutral.
         - AM Trend
             - Index SMT On Highs.
