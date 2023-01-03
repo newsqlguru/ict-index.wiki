@@ -2,7 +2,7 @@
 ### https://twitter.com/FlawInTheMatrix/status/1605539877910560769
 
 #### Opening Range
-        - When we have a very one-sided range overextended we generally look for the high or low to be violated later in the day. The extension gives us something to trade back into.
+- When we have a very one-sided range overextended we generally look for the high or low to be violated later in the day. The extension gives us something to trade back into.
 
 #### AM Trend
     - Combine with HTF Bias finding our draw on liquidity, we ask what did London do? 
