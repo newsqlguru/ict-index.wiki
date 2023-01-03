@@ -61,7 +61,8 @@
         - Rely on Time of Day for High (15m-60m PDA)
         OR
         - Drops into FV Discount Array then rally into close.
-    
+![AM Trend](\resources\images\ict-intraday-profile-two-session-up-close.jpg)  
+
     ##### AM Rally PM Reversal
     - Institutional Order Flow: Bull - Under HTF Prem PDA.
     - AM Trend
