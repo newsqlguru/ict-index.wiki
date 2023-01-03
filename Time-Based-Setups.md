@@ -26,5 +26,6 @@
 
 #### Scenario 3
 1.     Liquidity runs with No SMT Divergence confirmation.
-       - Liquidity has been raided, but there are no correlated assets showing SMT divergence.
+       - Liquidity has been raided. 
+         - But there are no correlated assets showing SMT divergence.
 1.     No trades should be taken if this is found.
