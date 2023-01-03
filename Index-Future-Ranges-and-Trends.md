@@ -1,7 +1,7 @@
 ## Index Futures Thread
 ### https://twitter.com/FlawInTheMatrix/status/1605539877910560769
 
-- Opening Range
+#### Opening Range
         - When we have a very one-sided range overextended we generally look for the high or low to be violated later in the day. The extension gives us something to trade back into.
 
 #### AM Trend
