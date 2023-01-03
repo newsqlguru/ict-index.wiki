@@ -1,4 +1,5 @@
-### Time based strategies
+### Time then Price 
+--ICT 
 #### https://twitter.com/phantom_ict
 
 #### Scenario 1
@@ -19,7 +20,8 @@
         - A raid on liquidity has happened before NY Open in this case.
 1.      Confirm with SMT divergence. NQ and ES
 1.      Identify the 2022 Model. An untapped FVG should be left that will get tagged at the NY Open.
-1.      Enter on the FVG once it's tagged after open and exit at 10:30. Note price may reach external liquidity before 10:30.
+1.      Enter on the FVG once it's tagged after open and exit at 10:30. 
+          -  Note price may reach external liquidity before 10:30.
 
 #### Scenario 3
 1.     Liquidity runs with No SMT Divergence confirmation.
