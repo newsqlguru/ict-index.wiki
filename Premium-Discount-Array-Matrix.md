@@ -1,7 +1,7 @@
 #### Defining Premium Discount Arrays
 - https://www.youtube.com/watch?v=pwO-E-OOH5k
 
-##### Why track Premium Discount with in a Range of Price Action?
+##### Why track Premium Discount within a Range of Price Action?
 - On any time frame chart we are looking for price in a premium or discount market.
   - There are two elements we think of as a trader, we think in terms of price as valued at to low of a price (discount) or to high of a price (premium).
 - The algorithm has similar processes built into it, a premium and discount market.
