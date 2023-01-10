@@ -13,7 +13,7 @@
   - Compare relative highs and lows.
 
 - Between 13:00-15:00 am EST.
-  - Compare relative lighs and lows.
+  - Compare relative highs and lows.
 
 - When Institutional Order Flow is Bullish = Compare Lows.
   - One index will fail to confirm Lower Lows in all three.
@@ -29,5 +29,18 @@
 ---
 - (Smart Money Technique) SMT Divergence, compares correlated assets to find "cracks in correlation", when these assets don't follow correlation and diverge in price action this is an indication of manipulation by Smart Money.
 
+- When looking for SMT Divergence, we are looking at the assets on the same time frame and the same date time.
+- SMT Divergence can be applied to Bullish and Bearish markets and can be found with positive and negative correlated assets.
 
+- Correlated assets create a "Symmetrical Market" when correlation is under normal conditions. 
+  - In the case of a positive correlation (0..1) the assets will move in the same direction, a higher high in one asset will result in a higher high in the correlated asset.
+
+  - In the case of a negative correlation (0..-1) the assets will move in the opposite direction, a higher high in one asset will result in a lower low in the correlated asset.
+![image](https://user-images.githubusercontent.com/13722748/211642047-0868aad2-f655-473a-bf94-2fb8f1ec8b86.png)
+
+- We look for cracks in correlation, giving us an indication that SMT is in play.
+
+- When an asset fails to make a lower low it is being bought up to support it's price.
+- When an asset fails to make a higher high it is being sold up to repress it's price.
+ 
 
