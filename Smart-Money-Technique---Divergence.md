@@ -43,4 +43,20 @@
 - When an asset fails to make a lower low it is being bought up to support it's price.
 - When an asset fails to make a higher high it is being sold up to repress it's price.
  
+- When the market is symmetrical and there is no divergence in correlation, reversals are not high probability trades. Stalking a reversal should be avoided as the symmetrical market confirms the trend is most likely to continue.
+- https://www.youtube.com/watch?v=GuycI8XubgE&t=135s
+![image](https://user-images.githubusercontent.com/13722748/211651051-76b57c91-b980-4c98-80fa-dbd875773aaf.png)
+- We can anticipate a "Turtle Soup" price action in a symmetrical market.
+- Symmetrical markets confirm price, any moves below old highs/lows are a liquidity raid in preparation for trend continuation.
+
+- Non-Symmetrical markets provide high probabilities for reversal trades.
+- These market conditions confirm the market trend will change rather than continue.
+
+
+
+
+
+
+
+
 
