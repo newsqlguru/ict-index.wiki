@@ -13,10 +13,10 @@
 - Index Divergence
   - Compare NQ, YM, ES for price divergence.
 
-- Between 05:00-09:30 am EST.
+- Between 05:00-09:30 EST.
   - Compare relative highs and lows.
 
-- Between 13:00-15:00 am EST.
+- Between 13:00-15:00 EST.
   - Compare relative highs and lows.
 
 - When Institutional Order Flow is Bullish = Compare Lows.
