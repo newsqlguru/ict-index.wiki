@@ -25,13 +25,14 @@
 ![ict-pd-array-matrix](https://user-images.githubusercontent.com/13722748/211376607-970c861d-2bde-4237-9af3-a2202defe3c7.png)
 
 ###### PD Array POI Order of Precedence, from Equilibrium
+ - Bearish Premium Array
  - Premium Extreme 
     - (7) Old Low/High
     - (6) Rejection Block
     - (5) Bearish Order Block
     - (4) Fair Value Gap
     - (3) Liquidity Void
-    - (2) Bullish Breaker
+    - (2) Bearish Breaker
     - (1) Mitigation Block
 - 50% Equilibrium
     - (1) Mitigation Block
@@ -42,6 +43,7 @@
     - (6) Rejection Block
     - (7) Old Low/High
 - Discount Extreme
+- Bullish Discount Array
 
 - If we don't see the POI look to the next POI in the list, 1-7.
   - A Mitigation Block will most likely prevent price from moving to Liquidity Void.
