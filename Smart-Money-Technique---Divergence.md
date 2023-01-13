@@ -1,9 +1,17 @@
 #### Smart Money Technique - Correlated Asset Divergence
 
 ---
-- Video Reference
+- Video References
   - ICT Forex - The ICT Smart Money Technique or SMT
   - https://www.youtube.com/watch?v=isXicdayBwA
+  
+  - ICT Mentorship Core Content - Month 10 - Index Futures - AM Trend
+  - https://www.youtube.com/watch?v=wWCKTEhVp2o
+
+  - ICT Mentorship Core Content - Month 10 - Index Futures - PM Trend
+  - https://www.youtube.com/watch?v=qZg_5bac518
+
+
 ---
 
 ##### tldr
