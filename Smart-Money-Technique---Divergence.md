@@ -16,7 +16,7 @@
 - Between 05:00-09:30 EST.
   - Compare relative highs and lows.
 
-- Between 13:00-15:00 EST.
+- Between 12:00-15:00 EST.
   - Compare relative highs and lows.
 
 - When Institutional Order Flow is Bullish = Compare Lows.
@@ -26,6 +26,8 @@
   - One index will fail to confirm Higher Highs in all three.
 
 ![image](https://user-images.githubusercontent.com/13722748/211656926-8aa61eb0-9af8-483f-9dcc-0ee0d3ddaf0e.png)
+
+![image](https://user-images.githubusercontent.com/13722748/212386557-20fe7571-f5de-4270-bc37-30537321c0e1.png)
 
 ---
 - (Smart Money Technique) SMT Divergence, compares correlated assets to find "cracks in correlation", when these assets don't follow correlation and diverge in price action this is an indication of manipulation by Smart Money.
