@@ -1,5 +1,8 @@
 ### Time then Price 
 --ICT 
+
+- The algorithm runs on time then price, kill zones allow traders to take advantage of higher probability trade setups.
+
 #### https://twitter.com/phantom_ict
 
 #### Scenario 1
