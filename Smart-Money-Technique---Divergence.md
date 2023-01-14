@@ -20,6 +20,7 @@
   - We look for divergence to know when Smart Money is entering the market.
   - SMT is not a timing tool, it is a confirmation tool. 
   - https://youtu.be/i8xt0EQDjNY?list=PLVgHx4Z63paZ0R9gMaq0y2fM_2vyNJadp&t=2207
+  - SMT requires a narrative, it is not used in isolation, it's used in confluence with other concepts.
 
 - Index Divergence
   - Compare NQ, YM, ES for price divergence.
