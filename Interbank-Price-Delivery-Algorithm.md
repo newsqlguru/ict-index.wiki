@@ -1,3 +1,7 @@
+### IPDA (Interbank Price Delivery Algorithm)
+- Time then Price
+
+
 IPDA Action Sequence
 ```mermaid
 flowchart TD;
