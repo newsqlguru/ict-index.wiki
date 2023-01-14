@@ -15,8 +15,11 @@
 ---
 
 ##### tldr
+
 - Smart Money is unable to hide manipulation when their positions cause divergence between assets with a known correlation.
   - We look for divergence to know when Smart Money is entering the market.
+  - SMT is not a timing tool, it is a confirmation tool. 
+  - https://youtu.be/i8xt0EQDjNY?list=PLVgHx4Z63paZ0R9gMaq0y2fM_2vyNJadp&t=2207
 
 - Index Divergence
   - Compare NQ, YM, ES for price divergence.
