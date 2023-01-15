@@ -22,9 +22,9 @@
     - [ ] Have Sell Stops been attacked with a run on SSL?
     - [ ] Is there a Break of Structure (BOS), in the form of a Swing High for a bullish BOS?
     - [ ] Is there a Displacement of Price, a large dynamic energetic candle that breaks higher than the prior Swing High?
-    - [ ] Has a Fair Value Gap been created by displacement, an imbalance in price delivery to one side, in this case buy side.
-    - [ ] Possible Trade entry, when price trades into the FVG a long trade can be entered.
-      - [ ] Alternative trade entry, a buy order can be placed at the top of the displacement candle with a stop loss at the bottom (low) of the FVG.
+    - [ ] Has a Fair Value Gap (FVG) been created by displacement, an imbalance in price delivery to one side, in this case buy side.
+    - [ ] Possible Trade Entry on retracement into FVG, when price trades into the FVG a long trade can be entered.
+      - [ ] Alternative trade entry if FVG retracement is missed, after retracement and before price breaks above the displacement high, a buy order can be placed at the top of the displacement candle with a stop loss at the top (high) of the FVG.
     - [ ] Take Profit Exit, target the Premium Market for trade exit, when price moves above 50% consider an exit or partial exit. 
 
   - Bearish
@@ -33,8 +33,8 @@
     - [ ] Is there a Break of Structure (BOS), in the form of a Swing Low for a bearish BOS?
     - [ ] Is there a Displacement of Price, a large dynamic energetic candle that breaks lower than the prior Swing Low?
     - [ ] Has a Fair Value Gap been created by displacement, an imbalance in price delivery to one side, in this case sell side.
-    - [ ] Possible Trade entry, when price trades into the FVG a short trade can be entered.
-      - [ ] Alternative trade entry, a sell stop can be placed at the bottom of the displacement candle with a stop loss at the top (high) of the FVG.
+    - [ ] Possible Trade Entry on retracement into FVG, when price trades into the FVG a short trade can be entered.
+      - [ ] Alternative trade entry if FVG retracement is missed, after retracement and before price breaks below the displacement low, a sell stop can be placed at the bottom of the displacement candle with a stop loss at the bottom (low) of the FVG.
     - [ ] Take Profit Exit, target the Discount Market for trade exit, when price moves below 50% consider an exit or partial exit. 
        
 ![image](https://user-images.githubusercontent.com/13722748/212561318-293f8b8c-7b7a-4f9e-b8ef-eafcadc742a5.png)
