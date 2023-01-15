@@ -55,8 +55,8 @@
 
 #### Include CBDR (Central Bank Dealers Range)
 - Incorporating that range in price
-- Looking consolidations within the CBDR
-- Look for StDev to align with potential highs and lows of the day.
+- Look for consolidations within the CBDR
+- Identify STDev that align with potential highs and lows of the day.
 - Typically most days will be within +/- 3 STDevs of CBDR
 
 - When the HTF Analysis suggests bullishness, use -1, -2, -3 STDev of the CBDR for long entries.
