@@ -1,6 +1,7 @@
-Welcome to the ict-index wiki!
+Welcome to the ict-index wiki, a resource for learning ICT concepts.
 
-IPDA Action Sequence
+- Interbank Price Delivery Algorithm 
+  - Action Sequence
 ```mermaid
 flowchart TD;
     
@@ -12,3 +13,6 @@ flowchart TD;
     id2 --> id5;
     id5 -- loop --> id1;
 ```
+- Recommended Video Series
+![image](https://user-images.githubusercontent.com/13722748/212550095-24cd186d-b17b-4195-8a99-9258720f4bef.png)
+
