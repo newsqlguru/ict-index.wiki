@@ -54,7 +54,7 @@
     - Take profits, as London Close starts at 10:00-11:00
 
 #### Include CBDR (Central Bank Dealers Range)
-- Incorporating that range in price
+- Incorporate the range in price high/low from 14:00 - 20:00 EST.
 - Look for consolidations within the CBDR
 - Identify STDev that align with potential highs and lows of the day.
 - Typically most days will be within +/- 3 STDevs of CBDR
