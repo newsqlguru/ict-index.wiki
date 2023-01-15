@@ -4,6 +4,11 @@
 
 - Anytime a significant price move higher is expected always anticipate some measure of stop hunt on short term lows, taking out Sell Side Liquidity (SSL).
 
+- Run on liquidity, buy stops or sell stops at old highs/lows are run and taken. 
+
+- Handle, is the round dollar number of the index. 
+  - i.e. ES has $0.25 ticks per dollar or 4 ticks per handle. ES is priced at $12.50 per tick or $50.00 per handle.
+
 - Measure the Dealing Range, recent highest high to lowest low of the time frame.
   - Premium Market, above 50%
   - Equilibrium 50%
@@ -11,8 +16,18 @@
 
 - Focus on time frame 08:30 - 11:00 EST for optimal setups
 
-- Look for run on liquidity, buy stops or sell stops to be run and taken.
-  - Bearish Scenario
+#### Trade Scenarios
+  - Bullish
+    - [ ] Is price in a Discount Market?
+    - [ ] Have Sell Stops been attacked with a run on SSL?
+    - [ ] Is there a Break of Structure (BOS), in the form of a Swing High for a bullish BOS?
+    - [ ] Is there a Displacement of price, a large dynamic energetic candle that breaks higher than the prior Swing High?
+    - [ ] Has a Fair Value Gap been created by the Displacement, an imbalance in price delivery to one side, in this case buy side.
+    - [ ] Possible Trade entry, when price trades into the FVG a long trade can be entered.
+      - [ ] Alternative trade entry, a buy order can be placed at the top of the displacement candle with a stop loss at the top of the FVG.
+    - [ ] Take Profit Exit, target the Premium Market for trade exit, when price moves above 50% consider an exit or partial exit. 
+
+  - Bearish
     - [ ] Is price in a Premium Market?
     - [ ] Have Buy Stops been attacked with a run on BSL?
     - [ ] Is there a Break of Structure (BOS), in the form of a Swing Low for a bearish BOS?
@@ -23,3 +38,17 @@
     - [ ] Take Profit Exit, target the Discount Market for trade exit, when price moves below 50% consider an exit or partial exit. 
        
 ![image](https://user-images.githubusercontent.com/13722748/212561318-293f8b8c-7b7a-4f9e-b8ef-eafcadc742a5.png)
+
+#### Homework
+
+- Back test intraday charts 4h, 1h, 15m, 5m, 4m, 3m, 2m, 1m. Find BOS after a run on BSL/SSL, in an opposing direction of the weekly range.
+- [ ] Find liquidity raids, run on a pool of liquidity. 
+      - If weekly bias is bullish look for a liquidity run below an old low.
+      - If weekly bias is bearish look for a liquidity run above an old high.
+- [ ] After the liquidity run as formed, move to a lower time frame to find BOS.
+- [ ] When a BOS has been created, find an imbalance for trade entry
+- [ ] Record the trade details for review, entry, number of handles, exit.
+- [ ] Calculate the number of trades and handles per week. 
+
+
+![image](https://user-images.githubusercontent.com/13722748/212561776-5384fc50-2129-452d-83ee-4e4f62566d2f.png)
