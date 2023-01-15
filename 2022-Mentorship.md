@@ -43,8 +43,8 @@
 
 - Back test intraday charts 4h, 1h, 15m, 5m, 4m, 3m, 2m, 1m. Find BOS after a run on BSL/SSL, in an opposing direction of the weekly range.
 - [ ] Find liquidity raids, run on a pool of liquidity. 
-      - If weekly bias is bullish look for a liquidity run below an old low.
-      - If weekly bias is bearish look for a liquidity run above an old high.
+  - If weekly bias is bullish look for a liquidity run below an old low.
+  - If weekly bias is bearish look for a liquidity run above an old high.
 - [ ] After the liquidity run as formed, move to a lower time frame to find BOS.
 - [ ] When a BOS has been created, find an imbalance for possible trade entry.
 - [ ] Create a dealing range for the time frame, from most recent highest high and lowest low.
