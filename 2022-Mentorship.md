@@ -46,7 +46,10 @@
       - If weekly bias is bullish look for a liquidity run below an old low.
       - If weekly bias is bearish look for a liquidity run above an old high.
 - [ ] After the liquidity run as formed, move to a lower time frame to find BOS.
-- [ ] When a BOS has been created, find an imbalance for trade entry
+- [ ] When a BOS has been created, find an imbalance for possible trade entry.
+- [ ] Create a dealing range for the time frame, from most recent highest high and lowest low.
+- [ ] Split the range at 50%, target the first Point of Interest in the opposite market as the trade exit target.
+  - Target the old high/low or first imbalance over or under 50% as the trade exit, do not try to target the full range. 
 - [ ] Record the trade details for review, entry, number of handles, exit.
 - [ ] Calculate the number of trades and handles per week. 
 
