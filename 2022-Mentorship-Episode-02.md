@@ -10,7 +10,8 @@
   - Before the next time frame begins, we observe price action on the time 
 price going to go higher or lower? 
     - It is important that we do not try to predict the close of the time frame, only the direction.
-
+  - Transpose higher time frame points of interest to lower time frames.
+    - Highs, Lows, Imbalances.
 
 |Time Frame Chart| Analysis Time| Factors of Importance | Draw on Liquidity| Directional Bias|   
 |---|---|---|---|---|
