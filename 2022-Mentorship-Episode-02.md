@@ -19,9 +19,12 @@ price going to go higher or lower?
 | Daily | Before start of day | Weekly High/Low? <br/> Daily Swing Highs/Lows? <br/> Weekly Dealing Range Position? <br/> Day of Week?  | Short-term Highs/Lows? <br/> Imbalances? | Up? <br/> Down? <br/> Neutral? |
 | Hourly | Before start of day | Daily High/Low? <br/> Hourly Swing Highs/Lows? <br/> Daily Dealing Range Position? | Short-term Highs/Lows? <br/> Imbalances? | Up? <br/> Down? <br/> Neutral? |
 
-- Any time a significant price move lower is expected always anticipate some measure of stop hunt on short term highs, taking out Buy Side Liquidity (BSL).
+---
+#### Key Concepts
 
-- Any time a significant price move higher is expected always anticipate some measure of stop hunt on short term lows, taking out Sell Side Liquidity (SSL).
+- When a significant price move lower is expected always anticipate some measure of stop hunt on short term highs, taking out Buy Side Liquidity (BSL).
+
+- When a significant price move higher is expected always anticipate some measure of stop hunt on short term lows, taking out Sell Side Liquidity (SSL).
 
 - Run on liquidity, buy stops or sell stops at old highs/lows are run and taken. 
 
@@ -34,6 +37,8 @@ price going to go higher or lower?
   - Discount Market, below 50%
 
 - Focus on time frame 08:30 - 11:00 EST for optimal setups
+
+--- 
 
 #### Trade Scenarios
   - Bullish
