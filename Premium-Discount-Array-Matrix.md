@@ -3,7 +3,7 @@
 
 ##### Why track Premium Discount within a Range of Price Action?
 - On any time frame chart we are looking for price in a premium or discount market.
-  - There are two elements we think of as a trader, we think in terms of price as valued at to low of a price (discount) or to high of a price (premium).
+  - There are two elements we think of as a trader, we think in terms of price as valued at too low of a price (discount) or too high of a price (premium).
 - The algorithm has similar processes built into it, a premium and discount market.
 
 - Once the price gets to an area of to much discount or premium, then the price will need to have a premium or discount built into it, and the price will move higher or lower.
