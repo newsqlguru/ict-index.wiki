@@ -28,6 +28,8 @@ price going to go higher or lower?
 
 - Run on liquidity, buy stops or sell stops at old highs/lows are run and taken. 
 
+- Larger liquidity pools exist at equal highs/lows and relatively equal highs/lows.
+
 - Handle, is the round dollar number of the index. 
   - i.e. ES has $0.25 ticks per dollar or 4 ticks per handle. ES is priced at $12.50 per tick or $50.00 per handle.
 
