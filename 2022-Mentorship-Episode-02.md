@@ -22,6 +22,7 @@ price going to go higher or lower?
 ---
 #### Key Concepts
 
+#####  Liquidity Raids 
 - When a significant price move lower is expected always anticipate some measure of stop hunt on short term highs, taking out Buy Side Liquidity (BSL).
 
 - When a significant price move higher is expected always anticipate some measure of stop hunt on short term lows, taking out Sell Side Liquidity (SSL).
@@ -30,14 +31,17 @@ price going to go higher or lower?
 
 - Larger liquidity pools exist at equal highs/lows and relatively equal highs/lows.
 
+#### Index Leverage
 - Handle, is the round dollar number of the index. 
   - i.e. ES has $0.25 ticks per dollar or 4 ticks per handle. ES is priced at $12.50 per tick or $50.00 per handle.
 
+#### Dealing Range
 - Measure the Dealing Range, recent highest high to lowest low of the time frame.
   - Premium Market, above 50%
   - Equilibrium 50%
   - Discount Market, below 50%
 
+#### High Probability Trade Time
 - Focus on time frame 08:30 - 11:00 EST for optimal setups
 
 --- 
