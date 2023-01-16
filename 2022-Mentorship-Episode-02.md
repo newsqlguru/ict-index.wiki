@@ -1,5 +1,23 @@
 ### Episode 2
 
+#### Bias Determination 
+  - Top Down Approach, review price action starting on the higher time frame of our preferred trading style, we are building a narrative that helps us determine bias. The goal is to determine which way will price move based on our understanding of market conditions. 
+    - e.g.
+      - If we are targeting long term trades, we would develop a narrative for bias on the Yearly, Quarterly, and Monthly charts. 
+      - If we are targeting swing trades, we would develop a narrative for bias on the Monthly, Weekly, and Daily charts. 
+      - If we are targeting intraday trades, we would develop a narrative for bias on the Weekly, Daily, and 4 Hour charts.
+
+  - Before the next time frame begins, we observe price action on the time 
+price going to go higher or lower? 
+    - It is important that we do not try to predict the close of the time frame, only the direction.
+
+
+|Time Frame Chart| Analysis Time| Factors of Importance | Draw on Liquidity| Directional Bias|   
+|---|---|---|---|---|
+| Weekly | Before start of week | Seasonality? <br/> Fed Interest Rate Stance? <br/> Earning Season? <br/> Volatility? <br/> Market Sentiment? | Weekly High/Low? <br/> Imbalances? | Up? <br/> Down? <br/> Neutral? |
+| Daily | Before start of day | Weekly High/Low? <br/> Daily Swing Highs/Lows? <br/> Weekly Dealing Range Position? <br/> Day of Week?  | Short-term Highs/Lows? <br/> Imbalances? | Up? <br/> Down? <br/> Neutral? |
+| Hourly | Before start of day | Daily High/Low? <br/> Hourly Swing Highs/Lows? <br/> Daily Dealing Range Position? | Short-term Highs/Lows? <br/> Imbalances? | Up? <br/> Down? <br/> Neutral? |
+
 - Any time a significant price move lower is expected always anticipate some measure of stop hunt on short term highs, taking out Buy Side Liquidity (BSL).
 
 - Any time a significant price move higher is expected always anticipate some measure of stop hunt on short term lows, taking out Sell Side Liquidity (SSL).
