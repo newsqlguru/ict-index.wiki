@@ -40,7 +40,7 @@
     - (2) Bullish Breaker
     - (3) Liquidity Void
     - (4) Fair Value Gap
-    - (5) Bearish Order Block
+    - (5) Bullish Order Block
     - (6) Rejection Block
     - (7) Old Low/High
  - Discount Extreme
