@@ -1,9 +1,9 @@
-## Weekend review of the last week of trading.
+## Review of Last Week of Trading
 - The goal is to improve by honest review and self reflection on performance during the last week of trading sessions.
 
 ---
 
-### Know thy self
+### Know Thy Self
 - It is important to be honest, the good, bad, and ugly.
 - Use a positive tone when answering these questions. 
 - Do not take on a negative mindset, it will carry forward into your trading.
