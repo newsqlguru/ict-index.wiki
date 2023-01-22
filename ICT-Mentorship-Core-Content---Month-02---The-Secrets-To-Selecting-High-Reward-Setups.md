@@ -1,4 +1,4 @@
-- The Secrets To Selecting High Reward Setups 
+### The Secrets To Selecting High Reward Setups 
   - Proper mindset
   - Process thinking
   - How to think in term of foundations
@@ -47,7 +47,7 @@
   - Stick To It
   - Success
 
-- Big Picture Perspective
+#### Big Picture Perspective
 - At least 2 of 4 these must be in agreement.
 - any two works, doesn't need to be all four
 
@@ -72,7 +72,7 @@
       - Bullish
       - Bearish
 
-- Intermediate Perspective
+#### Intermediate Perspective
 - At least 2 of 3 must be in agreement
 
   - Top Down Analysis
@@ -100,7 +100,7 @@
       - Extreme market bullishness or bearishness
 
       
-- Short Term Perspective
+####  Short Term Perspective
 - At least 3 of 4 must agree.
 - preferred 1 from each.
 
@@ -122,6 +122,7 @@
     - Market Efficiency Paradigm
         - Where are the orders that SM can use for liquidity.
 
+#### Notes
 - When high, intermediate, and short agree we are ready for high probability trades.
 
 - Big Picture and Intermediate is determined at beginning of week or over weekend
@@ -154,8 +155,6 @@
 - We want boring trading, not high emotion trading.
   - Must be business as usual
 
-- Don't be in a rush to get to the feeling of being right, look at the market doing what I predicted. 
-- DO NOT DO THIS.
+- Don't be in a rush to get to the feeling of being right, look at the market doing what I predicted. DO NOT DO THIS.
 
 - Don't panic, make trading smooth and emotionless.
-
