@@ -1,4 +1,4 @@
-## Review of Last Week of Trading
+## Review Last Week of Trading
 - The goal is to improve by honest review and self reflection on performance during the last week of trading sessions.
 
 ---
