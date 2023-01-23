@@ -1,3 +1,5 @@
+- Video URL
+- https://www.youtube.com/watch?v=bftKgceXqYo&list=PLVgHx4Z63paZvjqerfbn320myZ06L1MOB&index=6
 ### The Secrets To Selecting High Reward Setups 
   - Proper mindset
   - Process thinking
