@@ -18,13 +18,13 @@
   - Expansion = Judas Swing (After 00:00 EST)
     - The Expansion is in the form of a Judas Swing and is making the high or low in London.
     - Setting up a Reversal to run stops. (London Swing)
-- Then another Expansion move approaching the NY Session Open.
-- There will be another Consolidation approaching the (08:00 to 08:30 EST) News Embargo Lift. (NY Consolidation)
-- Once the News Embargo Lift has occurred. (08:00 - 08:30)
-    - There will be an injection of Liquidity or a Reversal.
-- Then another Expansion
-- Then London Close, which can be a Reversal Condition.
-- Then Consolidation in preparation of the NY PM Session.
+  - Then another Expansion move approaching the NY Session Open.
+ - There will be another Consolidation approaching the (08:00 to 08:30 EST) News Embargo Lift. (NY Consolidation)
+   - Once the News Embargo Lift has occurred. (08:00 - 08:30)
+     - There will be an injection of Liquidity or a Reversal.
+ - Then another Expansion
+ - Then London Close, which can be a Reversal Condition.
+ - Then Consolidation in preparation of the NY PM Session.
 
   - We apply repeating characteristics to time of day.
 
