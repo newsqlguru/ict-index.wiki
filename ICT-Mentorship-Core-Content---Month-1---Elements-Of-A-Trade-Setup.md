@@ -31,6 +31,9 @@
 
 - IPDA Market Condition Flow
 
+- Video Reference
+- https://youtu.be/XwYYWBttWro?list=PLVgHx4Z63paYzh3KwUFX0UHQUf31CAEXk&t=1032
+
 - Always starts with Consolidation to -> Expansion
 ```mermaid
 flowchart LR;
