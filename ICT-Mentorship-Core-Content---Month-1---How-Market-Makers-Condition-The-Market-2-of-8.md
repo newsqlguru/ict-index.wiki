@@ -76,7 +76,7 @@
     - Will happen fast depending on time.
 - Apply time to structure
 
-  - AR = Consolidation
+  - Asian Range = Consolidation
   - London Open = Expansion to Reverse in London for High/Low of Day then Expand
   - NY AM = Small Consolidation to Retracement (08:00-08:30) to Expansion
   - Reversal Back to Consolidation
