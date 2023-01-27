@@ -50,6 +50,8 @@
         - 2016 Premium ICT Mentorship Core Content Lectures
           - https://www.youtube.com/playlist?list=PLVgHx4Z63paYzh3KwUFX0UHQUf31CAEXk
 
+    - New Series for 2023
+      - https://www.youtube.com/playlist?list=PLVgHx4Z63pabpjlduWBaEsn8VMtALhjGV
 ---
 
 ### Who created ICT?
