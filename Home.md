@@ -2,7 +2,9 @@
 - A resource for learning about ICT concepts.
 - This wiki is a work in progress additional content may be added in the future.
 
-- Note on wiki page naming conventions
+---
+ 
+- Navigation and a note on wiki page naming conventions
 - The wiki page naming convention is used to provide sorted table of content side bar.
   - Abbreviated Playlist Name, Month Id, Index Id, Sub-Index Id, Subject Term
     - e.g.
