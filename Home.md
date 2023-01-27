@@ -1,10 +1,18 @@
 ## Welcome to the ICT-Index Wiki
-  - A resource for learning about ICT concepts.
-    - This wiki is a work in progress additional content may be added in the future.
+- A resource for learning about ICT concepts.
+- This wiki is a work in progress additional content may be added in the future.
 
-  - Wiki page naming convention, used to provide sorted table of content side bar.
-   - Abbreviated Playlist Name, Month Id, Index Id, Sub-Index Id, Subject Term
-     - e.g. Core Month 01 03 04 Example Subject 
+- Note on wiki page naming conventions
+- The wiki page naming convention is used to provide sorted table of content side bar.
+  - Abbreviated Playlist Name, Month Id, Index Id, Sub-Index Id, Subject Term
+    - e.g.
+      - ICT Mentorship Core Content - Month 04 - Reclaimed ICT Orderblock (3.4) is named as
+      - Core Month 01 03 04 Example Subject
+  - If the playlist videos don't include one of the naming terms it will be omitted.
+    - e.g.
+      - Playlist, Index Id  
+      - 2022 ICT Mentorship Episode 5 is named as
+      - 2022 05
 ---
 
 ### What is ICT?
