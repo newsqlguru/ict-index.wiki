@@ -1,5 +1,6 @@
 ## Welcome to the ICT-Index Wiki
   - A resource for learning about ICT concepts.
+    - This wiki is a work in progress additional content may be added in the future.
 
 ---
 
