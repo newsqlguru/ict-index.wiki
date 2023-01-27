@@ -1,6 +1,6 @@
 ## ICT Mentorship Core Content - Month 1 - How Market Makers Condition The Market
 - https://youtu.be/XwYYWBttWro?list=PLVgHx4Z63paYzh3KwUFX0UHQUf31CAEXk
--2
+- 2
 
 ### Key Terms
 
