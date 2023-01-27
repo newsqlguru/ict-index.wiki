@@ -2,6 +2,9 @@
   - A resource for learning about ICT concepts.
     - This wiki is a work in progress additional content may be added in the future.
 
+  - Wiki page naming convention, used to provide sorted table of content side bar.
+   - Abbreviated Playlist Name, Month Id, Index Id, Sub-Index Id, Subject Term
+     - e.g. Core Month 01 03 04 Example Subject 
 ---
 
 ### What is ICT?
