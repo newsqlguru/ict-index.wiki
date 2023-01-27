@@ -1,17 +1,19 @@
-
-- 1 of 8
-
-### ICT Mentorship Core Content - Month 1 - Elements Of A Trade Setup
+## ICT Mentorship Core Content - Month 1 - Elements Of A Trade Setup
 
 - https://youtu.be/0LhteuLVuDU?list=PLVgHx4Z63paYzh3KwUFX0UHQUf31CAEXk
+- 1
 
-#### Deep Dive Series
+### Key Terms
 
-- Market Maker
-- Precision Trading
-- Sniper
+### Content
 
-#### Context or Framework Frame the Trade Idea
+- Deep Dive Series
+
+  - Market Maker
+  - Precision Trading
+  - Sniper
+
+- Context or Framework Frame the Trade Idea
 
 - Consolidation, a small range of price action allowing Market Makers to accumulate orders above and below the range.
 - Expansion, a dynamic price move away from consolidation, larger and more energetic price moves.
@@ -20,15 +22,14 @@
 
 - The market will only be in one of these conditions at a time.
 
-#### Reference Points in Institutional Order Flow
+- Reference Points in Institutional Order Flow
 
-- Orderblocks
-- Fair Value Gap & Liquidity Voids
-- Liquidity Pools
-- Equilibrium
+  - Orderblocks
+  - Fair Value Gap & Liquidity Voids
+  - Liquidity Pools
+  - Equilibrium
 
-#### IPDA
-
+- IPDA
 - IPDA Market Condition Flow
 
 - Video Reference
@@ -144,10 +145,16 @@ flowchart LR;
   - NOTE: Consolidation range is defined by Bodies of candles not Wicks.
   - Price will expand away then return to equilibrium, then expand for the bigger move.
 
-#### Find one setup out of three or find all three setups.
+- Find one setup out of three or find all three setups.
 
 - Within Daily Time Frame
   - Equilibrium
   - Orderblock
   - Void Gaps
 
+### Notes
+
+- Find 10 occurrences in past price action and log them in your trade journal.
+- Extra credit if found on multiple time frames.
+
+---
