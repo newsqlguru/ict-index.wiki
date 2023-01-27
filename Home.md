@@ -1,5 +1,4 @@
 ## Welcome to the ICT-Index Wiki
-
   - A resource for learning about ICT concepts.
 
 ---
@@ -8,25 +7,49 @@
   - ICT is an acronym for The Inner Circle Trader.
 
   - The term ICT is used to describe the concepts, techniques, and system for trading assets and securities in financial markets.
-  
+
+---
+
+### What styles of trading are supported by ICT?  
   - The trading system is applicable to many styles of trading.
     - Long Term or Position Trading
     - Swing or Intermediate Term Trading
     - Intraday or Day Trading
     - Scalping or Micro Trading
 
-### When was ICT Created?
-  - The concepts were created in the 1990s, applied, and refined over the years. 
+### What types of markets can be traded these concepts?
+  - Primary
+    - Forex
+    - Futures
+    - Indices
+  - Secondary
+   - Crypto
+   - Individual Stocks
 
-
+---
+ 
 ### Where can we find resources to learn ICT?
-  - There are many resources online, the best is from the creator of the system. He has an extensive video library that teaches the system from beginner to advanced.
+  - There are many resources online, the best is from the creator of the system. 
+  - He created an extensive video library that teaches the system from beginner to advanced.
 
   - Youtube Videos
     -  https://www.youtube.com/@InnerCircleTrader
   - There are many playlists covering a variety of material.
+    - Suggested paths of study
+      - One
+        - 2022 Mentorship Series
+          - https://www.youtube.com/playlist?list=PLVgHx4Z63paYiFGQ56PjTF1PGePL3r69s 
+      - Two 
+        - ICT Market Maker Forex Series
+          - https://www.youtube.com/playlist?list=PLVgHx4Z63paZ0R9gMaq0y2fM_2vyNJadp
+        - ICT Pattern Recognition - Optimal Trade Entry
+          - https://www.youtube.com/playlist?list=PLVgHx4Z63paY_zqefCOHItTatr3ptUcAB
+        - ICT Forex Scout Sniper Basic Field Guide Series
+          - https://www.youtube.com/playlist?list=PLVgHx4Z63paZuvcenUdDQejrBV8iVOhq8
+        - 2016 Premium ICT Mentorship Core Content Lectures
+          - https://www.youtube.com/playlist?list=PLVgHx4Z63paYzh3KwUFX0UHQUf31CAEXk
 
-
+---
 
 ### Who created ICT?
   - The concepts and system were created by Michael J. Huddleston.
@@ -41,3 +64,7 @@
 - Recommended Video Series
 ![image](https://user-images.githubusercontent.com/13722748/212550095-24cd186d-b17b-4195-8a99-9258720f4bef.png)
 
+---
+
+### When was ICT Created?
+  - The concepts were created in the 1990s, applied, and refined over the years. 
