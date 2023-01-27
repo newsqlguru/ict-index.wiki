@@ -1,6 +1,8 @@
 ## Welcome to the ICT-Index Wiki
 - A resource for learning about ICT concepts.
 - This wiki is a work in progress additional content may be added in the future.
+- The content in this repo and wiki are not and should not be considered financial advice. 
+
 
 ---
 
