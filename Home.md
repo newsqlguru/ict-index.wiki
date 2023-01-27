@@ -3,19 +3,6 @@
 - This wiki is a work in progress additional content may be added in the future.
 
 ---
- 
-- Navigation and a note on wiki page naming conventions
-- The wiki page naming convention is used to provide sorted table of content side bar.
-  - Abbreviated Playlist Name, Month Id, Index Id, Sub-Index Id, Subject Term
-    - e.g.
-      - ICT Mentorship Core Content - Month 04 - Reclaimed ICT Orderblock (3.4) is named as
-      - Core Month 01 03 04 Example Subject
-  - If the playlist videos don't include one of the naming terms it will be omitted.
-    - e.g.
-      - Playlist, Index Id  
-      - 2022 ICT Mentorship Episode 5 is named as
-      - 2022 05
----
 
 ### What is ICT?
   - ICT is an acronym for The Inner Circle Trader.
@@ -87,3 +74,17 @@
 
 ### When was ICT Created?
   - The concepts were created in the 1990s, applied, and refined over the years. 
+
+---
+ 
+- Navigation and a note on wiki page naming conventions
+- The wiki page naming convention is used to provide sorted table of content side bar.
+  - Abbreviated Playlist Name, Month Id, Index Id, Sub-Index Id, Subject Term
+    - e.g.
+      - ICT Mentorship Core Content - Month 04 - Reclaimed ICT Orderblock (3.4) is named as
+      - Core Month 01 03 04 Example Subject
+  - If the playlist videos don't include one of the naming terms it will be omitted.
+    - e.g.
+      - Playlist, Index Id  
+      - 2022 ICT Mentorship Episode 5 is named as
+      - 2022 05
