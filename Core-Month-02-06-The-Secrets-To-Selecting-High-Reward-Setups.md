@@ -6,7 +6,7 @@
 
 ### Content
 
-- Entires
+- Entries
 - Setups
 - Bullish or Bearish
 - Proper mindset
