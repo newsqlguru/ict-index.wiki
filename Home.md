@@ -23,9 +23,10 @@
     - Forex
     - Futures
     - Indices
+    - Commodities 
   - Secondary
-   - Crypto
-   - Individual Stocks
+    - Crypto
+    - Individual Stocks
 
 ---
  
