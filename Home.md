@@ -18,6 +18,8 @@
     - Intraday or Day Trading
     - Scalping or Micro Trading
 
+---
+
 ### What types of markets can be traded these concepts?
   - Primary
     - Forex
