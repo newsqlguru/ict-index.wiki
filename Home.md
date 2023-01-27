@@ -7,7 +7,7 @@
 ### What is ICT?
   - ICT is an acronym for The Inner Circle Trader.
 
-  - The term ICT is used to describe the concepts, techniques, and system for trading assets and securities in financial markets.
+  - The term ICT is also used interchangeably to describe the concepts, techniques, and system for trading assets and securities in financial markets.
 
 ---
 
