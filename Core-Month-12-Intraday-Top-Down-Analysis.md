@@ -1,6 +1,5 @@
-#### ICT Video Review
-#### ICT Mentorship Core Content - Month 12 - Intraday Top Down Analysis
-#### https://www.youtube.com/watch?v=Oec_0NM_OeY&list=PLVgHx4Z63paaQ-8s2wrhfi6N2O_lTPuAI&index=4
+## ICT Mentorship Core Content - Month 12 - Intraday Top Down Analysis
+- https://www.youtube.com/watch?v=Oec_0NM_OeY&list=PLVgHx4Z63paaQ-8s2wrhfi6N2O_lTPuAI&index=4
 
 #### 4h to 5m chart analysis and execution:
 
