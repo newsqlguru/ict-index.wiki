@@ -6,15 +6,19 @@
 
 ### Content
 
-- MM False Flags
+- Market Maker False Flags
 
 - False Bull Flags In Price Action
 
   - Not all sudden Price Rallies that move into short term consolidation are Bull Flags.
+  
   - In mature bull trends or in HTF Distribution Levels, price will post false Bull Flags
+  
   - Retail Traders will see a Classic "continuation buy pattern" but it will result in a Reversal
+  
   - Take Away
-  - Understanding Higher Time Frame Charts & Premium Markets will assist in identifying.
+  
+    - Understanding Higher Time Frame Charts & Premium Markets will assist in identifying.
 
 - False Bear Flags In Price Action
 
