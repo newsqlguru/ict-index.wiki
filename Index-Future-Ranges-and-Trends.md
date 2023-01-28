@@ -61,7 +61,9 @@
         - Rely on Time of Day for High (15m-60m PDA)
         OR
         - Drops into FV Discount Array then rally into close.
-    
+
+     [[/resources/images/ict-intraday-profile-two-session-up-close.jpg]]  
+
     ##### AM Rally PM Reversal
     - Institutional Order Flow: Bull - Under HTF Prem PDA.
     - AM Trend
@@ -78,6 +80,7 @@
         - Run the Intraday High - Then Reveres into Close.
     - PM Trend can resume higher if AM Session Discount = HTF
 
+    [[/resources/images/ict-intraday-profile-am-rally-pm-reversal.jpg]]  
 
     ##### Consolidation AM Decline PM Rally
     - Institutional Order Flow: Neutral.
@@ -95,7 +98,9 @@
         - Runs the Lunch lows. [Sell Stop Liq Raid] - Then reaches for days buy stops.
         OR
         - Run the Intraday Low - Then reaches for ID/London Buy Stops.
-
+    
     - PM Trend can be consolidation from lunch to close as well.
 
+    [[/resources/images/ict-intraday-profile-consolidation-am-decline-pm-rally.jpg]]
+ 
 ##### Further study of this content is in month 10 Index futures videos.
