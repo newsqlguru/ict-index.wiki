@@ -45,8 +45,8 @@
   - Trader Wellness and Focus Check 
   - Start of Trading Day and 1st Session, 2nd Session, 3rd Session.
 
-    | Readiness | Time of Day | Health | Emotion | 
-    | --------- | ----------- | ----- | -------- | 
+    | Readiness | Time of Day | Health | Emotion | Notes |
+    | --------- | ----------- | ----- | -------- | ----- | 
 
 | 60m | Time of Day | Setup | Direction | Risk Level | Entry Level | Target Level | Duration | Lot | Outcome | Notes |
 | --- | ----------- | ----- | --------- | ---------- | ----------- | ------------ | -------- | --- | ------- | ----- |
