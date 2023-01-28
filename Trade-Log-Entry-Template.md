@@ -2,6 +2,9 @@
 
 - Logging and Journaling is critical to making progress with ICT concepts. 
 
+  - Video Reference
+    - https://www.youtube.com/watch?v=OUfb00hsGRA
+
 - Below are some suggested properties for trade log or journal entries.
  
 ### Types
