@@ -14,7 +14,11 @@
 - Price typically will want to revisit this "porous range" or void of contrarian liquidity.
 
 - When price is in a consolidation or small trading range we call this "Price In Balance" or price is at a point of equilibrium.
-- At some point price will move out of consolidation, creating an imbalance, this is displacement by Market Makers, it creates one sided price delivery.
+
+- At some point price will move out of consolidation, creating an imbalance, this is displacement by Market Makers, it creates one sided price delivery. 
+  - Liquidity Voids are also know as Price Imbalance or Displacement.
+  - Market Makers create this price movement, they are the only entity with enough equity to move the market out of consolidation periods. 
+
 - Price can stay away from the imbalance.
 
 - e.g move to another range and stay in the range.
