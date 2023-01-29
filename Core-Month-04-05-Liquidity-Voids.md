@@ -1,37 +1,53 @@
 ## ICT Mentorship Core Content - Month 04 - Liquidity Voids
+
 - https://youtu.be/HTQgH11W37o?list=PLVgHx4Z63pabb9rl1nyG58TG8PG8yzuao
+
 - 5
 
 ### Key Terms
 
-- Liquidity Void (LV)
-- Price Gap (PG)
+  - Liquidity Void (LV)
+  
+  - Price Gap (PG)
 
 ### Content
 
 - When to anticipate ranges to fill in.
-- Liquidity Void is a range in Price Delivery where one side of the Market Liquidity is shown in wide or "long" one sided range or candles.
+- Liquidity Void is a range in Price Delivery where one side of the Market Liquidity is shown in wide or "long" one sided range or candles in one direction.
+
 - Price typically will want to revisit this "porous range" or void of contrarian liquidity.
 
 - When price is in a consolidation or small trading range we call this "Price In Balance" or price is at a point of equilibrium.
 
 - At some point price will move out of consolidation, creating an imbalance, this is displacement by Market Makers, it creates one sided price delivery. 
+
   - Liquidity Voids are also know as Price Imbalance or Displacement.
+
   - Market Makers create this price movement, they are the only entities with enough equity to move the market out of consolidation periods. 
+  
+  - When we see a Liquidity Void created, it lets us know that Smart Money is in the marketplace and is anticipating price moving in a direction. Due to position size Smart Money will split their entry position into multiple chunks of orders, scaling in to their full position. In preparation for the larger price move. 
 
-- Price can stay away from the imbalance.
+  - A down close Liquidity Void is a void of Buy Side Liquidity.
+  
+  - A up close Liquidity Void is a void of Sell Side Liquidity.
 
-- e.g move to another range and stay in the range.
+- Price can stay away from the imbalance for some time.
 
-- LVs are when price is when price is delivered only on one side, it can also leave a gap in the void during this time.
+  - e.g Move to the range created by the imbalance and stay in that range rather than closing in the void.
+
+- LVs occur when price is delivered on one side only, it can also leave a Common Gap in the void during this time.
+
 - The market will want to reprice back through the void to balance price delivery, we don't know how long this will take.
+
 - If we anticipate price will close in the void.
-- A level of stops will be created so that it can be run, once stops have been price may start to close the void.
+  
+  - A level of stops will be created so that it can be run, once stops have been price may start to close the void.
 
-- Again we don't know the time this will take.
-- Price may also retrace back to the stop level and raid stops again to pair order before closing the void.
+  - Again we don't know the time this will take.
+  
+  - Price may also retrace back to the stop level and raid stops again to pair order before closing the void.
 
-- Note, when price trades to a key level multiple times, then trades aggressively away create a Price Gap, this is the market showing it wants to trade away from the level in the opposite direction. Creating an opportunity.
+- Note, when price trades to a key level multiple times, then trades aggressively away create a Price Gap, this is the market showing it wants to trade away from the level in the opposite direction. Creating an opportunity for a trade setup.
 
 - Price Gaps
 
