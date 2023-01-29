@@ -69,14 +69,22 @@
 
   - When we see a gap with no closure, meaning there are no candles closing in the gap. This creates a Common Gap.
 
+    - The market is indicating a willingness to move in the one sided direction of the candles that create the gap.
+
   - When we see a gap and we have an inclination that price will move in a direction we can put a limit order in at the gap.
 
   - Stops at the top/bottom of the candles that created the gap.
 
+  - Target old high/lows from entry.
+
+  - These can be very low drawdown trade setups.
+
 - Note, Market Makers are scaling in positions, they can't enter the entire position at one time. This is why we see price returning to key levels, bsl, ssl, and then reverting to the other direction. Market Makers are scaling in and once the position is filled the price will move aggressively away form the level. This creates the Common Price Gap.
 
 ### Notes
+
   - Find 10 occurrences in past price action and log them in your trade journal.
+
   - Extra credit if found on multiple time frames.
 
 ***
