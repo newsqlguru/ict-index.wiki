@@ -28,7 +28,7 @@
 
     - Use the rectangle tool to define FVG ranges. 
  
-  - FVGs remain on a time frame, meaning if we see a FVG on a HTF, when we drill down to LTF we will probably see a Liquidity Void. Wile the gap appears on HTF, we may see multiple candles in the range of the FVG on the LTF.
+  - FVGs remain on the specific time frame they are defined on, meaning if we see a FVG on a HTF, when we drill down to LTF we will probably see a Liquidity Void and or other Points of Interest. Wile the gap appears on HTF, we may see multiple candles in the range of the FVG on the LTF.
 
 - We expect price to want to fill in the FVG to balance delivery.
 
@@ -36,13 +36,19 @@
 
 - Trading FVGs
   
-  - Good trade in range bound price action.
+  -  Why would we anticipate a FVG will be closed? 
+
+    - Once a liquidity raid has happened price will move to close the gap, the initial raid creates an opportunity for a Turtle Soup setup, the false break below an old high/low raids the liquidity pool again before the FVG is closed.
+
+  - These are good trade setups in range bound price action.
+
+    - e.g. Approaching holidays.
 
   - Look for a FVG to be created.
 
   - Raid on Liquidity
 
-  - Prefer reqh/reql the gap before your trade would enter the gap.
+  - Prefer reqh/reql near a boundary of the FVG.
 
   - This would be extra draw for the market.
 
