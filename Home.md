@@ -42,10 +42,11 @@
     -  https://www.youtube.com/@InnerCircleTrader
   - There are many playlists covering a variety of material.
     - Suggested paths of study
-      - One
+      - Path One
         - 2022 Mentorship Series
           - https://www.youtube.com/playlist?list=PLVgHx4Z63paYiFGQ56PjTF1PGePL3r69s 
-      - Two 
+
+      - Path Two 
         - ICT Market Maker Forex Series
           - https://www.youtube.com/playlist?list=PLVgHx4Z63paZ0R9gMaq0y2fM_2vyNJadp
         - ICT Pattern Recognition - Optimal Trade Entry
