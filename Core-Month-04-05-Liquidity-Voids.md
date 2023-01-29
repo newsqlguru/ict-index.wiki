@@ -17,7 +17,7 @@
 
 - At some point price will move out of consolidation, creating an imbalance, this is displacement by Market Makers, it creates one sided price delivery. 
   - Liquidity Voids are also know as Price Imbalance or Displacement.
-  - Market Makers create this price movement, they are the only entity with enough equity to move the market out of consolidation periods. 
+  - Market Makers create this price movement, they are the only entities with enough equity to move the market out of consolidation periods. 
 
 - Price can stay away from the imbalance.
 
