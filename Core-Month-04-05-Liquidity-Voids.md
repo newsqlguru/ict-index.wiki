@@ -27,21 +27,33 @@
   
   - When we see a Liquidity Void created, it lets us know that Smart Money is in the marketplace and is anticipating price moving in a direction. Due to position size Smart Money will split their entry position into multiple chunks of orders, scaling in to their full position. In preparation for the larger price move. 
 
-  - A down close Liquidity Void is a void of Buy Side Liquidity.
-  
-  - A up close Liquidity Void is a void of Sell Side Liquidity.
+    - A down close Liquidity Void is a void of Buy Side Liquidity.
 
-- Price can stay away from the imbalance for some time.
+      - The absence of Buyers. Price is being offered, repricing, aggressively lower before Buyers step in.
+  
+    - A up close Liquidity Void is a void of Sell Side Liquidity.
+
+      - The absence of Sellers. Price is being offered, repricing, aggressively higher before Sellers step in.
+
+- Price can stay away from the void for some time and leave the range it creates open. The market will seek to close in the void at some future time.
 
   - e.g Move to the range created by the imbalance and stay in that range rather than closing in the void.
 
-- LVs occur when price is delivered on one side only, it can also leave a Common Gap in the void during this time.
+- Liquidity Voids occur when price is delivered on one side only, it can also leave a Price Gap in the void during this time.
+  
+  - We can observer Liquidity Voids on multiple time frames to gain a better understand of the price action involved.
+
+    - e.g. A single large displacement candle on a 5m chart will be made up of multiple candles on a lower time frame. We drill down to find one sided delivery and Price Gaps.
 
 - The market will want to reprice back through the void to balance price delivery, we don't know how long this will take.
 
 - If we anticipate price will close in the void.
   
   - A level of stops will be created so that it can be run, once stops have been price may start to close the void.
+
+    - Look for clean high/lows, double tops/bottoms.
+
+    - Once found look for a liquidity raid before price action begins to revert or reverse.
 
   - Again we don't know the time this will take.
   
