@@ -61,13 +61,19 @@
 
     - It may take more than one attempt too close the void.
 
-- Note, when price trades to a key level multiple times, then trades aggressively away create a Price Gap, this is the market showing it wants to trade away from the level in the opposite direction. Creating an opportunity for a trade setup.
+- When price trades to a key level (bsl/ssl/void close) multiple times, then trades aggressively away and creates a Price Gap, this is the market showing it wants to trade away from the level in the opposite direction. 
+
+  - Creating an opportunity for a trade setup.
 
 - Price Gaps
 
-- When we see a gap with no closure, meaning there are no candles closing in the gap. This creates a Common Gap.
-- When we see a gap and we have an inclination that price will move in a direction we can put a limit order in at the gap.
-- Stops at the top/bottom of the candles that created the gap.
+  - When we see a gap with no closure, meaning there are no candles closing in the gap. This creates a Common Gap.
+
+  - When we see a gap and we have an inclination that price will move in a direction we can put a limit order in at the gap.
+
+  - Stops at the top/bottom of the candles that created the gap.
+
+- Note, Market Makers are scaling in positions, they can't enter the entire position at one time. This is why we see price returning to key levels, bsl, ssl, and then reverting to the other direction. Market Makers are scaling in and once the position is filled the price will move aggressively away form the level. This creates the Common Price Gap.
 
 ### Notes
   - Find 10 occurrences in past price action and log them in your trade journal.
