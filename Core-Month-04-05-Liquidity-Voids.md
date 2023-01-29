@@ -41,7 +41,7 @@
 
 - Liquidity Voids occur when price is delivered on one side only, it can also leave a Price Gap in the void during this time.
   
-  - We can observer Liquidity Voids on multiple time frames to gain a better understand of the price action involved.
+  - We can observe Liquidity Voids on multiple time frames to gain a better understand of the price action involved.
 
     - e.g. A single large displacement candle on a 5m chart will be made up of multiple candles on a lower time frame. We drill down to find one sided delivery and Price Gaps.
 
@@ -55,9 +55,11 @@
 
     - Once found look for a liquidity raid before price action begins to revert or reverse.
 
-  - Again we don't know the time this will take.
+    - Again we don't know the time this will take.
   
-  - Price may also retrace back to the stop level and raid stops again to pair order before closing the void.
+    - Price may also retrace back to the stop level and raid stops again to pair order before closing the void.
+
+    - It may take more than one attempt too close the void.
 
 - Note, when price trades to a key level multiple times, then trades aggressively away create a Price Gap, this is the market showing it wants to trade away from the level in the opposite direction. Creating an opportunity for a trade setup.
 
