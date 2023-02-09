@@ -1,0 +1,110 @@
+
+## ICT Concepts are Based on Time and Price
+
+- Of the two variables, time is the more important, and can be thought of as Time then Price.
+- Time is the first factor traders should consider when making trade decisions.
+
+### Many of the concepts taught by ICT rely on time as the primary aspect of the concept.
+
+- It is important to remember time is fractal and concepts are applied on multiple time frames.
+
+- e.g.
+
+  - ICT Kill Zones are based on time of day.
+  - Weekly profiles are based on day of week.
+  - Monthly Bias is based on Order Flow on a Monthly time frame.
+  - Seasonality is based on Quarterly Market Shifts.
+
+- All times are NY Time, Eastern US Time Zone.
+
+- This page documents known concepts based on time resolution including the following resolutions.
+
+  - Daily
+  - Weekly
+  - Monthly
+  - Quarterly
+  - Seasonal
+  - IPDA Data Points (Look back and Projections)
+
+- Daily Time Resolution
+
+  | Hour(s)       | Related Concept(s)             | Purpose                       | Known Rules     | Notes                                                                 |
+  | ------------- | ------------------------------ | ----------------------------- | --------------- | --------------------------------------------------------------------- |
+  | 00:00         | Midnight Open                  | Start of IPDA trading day     | Reset of IPDA   | The algorithm resets for the next day at midnight NY time.            |
+  | 00:00 - 02:00 | Consolidation Range Projection | Projection range for next day |                 |                                                                       |
+  | 02:00 - 05:00 | London Open Kill Zone          | Start of London trading day   | Daily High/Low  | Typically high or low of the day will be set by London Open           |
+  | 07:00 - 10:00 | NY Open (Forex) Kill Zone      | NY AM Session                 |                 |                                                                       |
+  | 08:30 - 11:00 | NY Open Kill Zone              | NY AM Session                 |                 |                                                                       |
+  | 09:30         | NY Open Regular Session        | NY AM Session                 |                 |                                                                       |
+  | 09:50 - 10:10 | NY AM Macro                    | Raid or Rebalance             |                 |                                                                       |
+  | 10:00 - 12:00 | London Close Kill Zone         | End of London trading day     |                 |                                                                       |
+  | 10:50 - 11:10 | NY Pre-Lunch Macro             | Raid or Rebalance             |                 |                                                                       |
+  | 11:00         | Middle of London Close         | End of London trading day     | Risk off        |                                                                       |
+  | 11:50 - 12:10 | NY Lunch Macro                 | Raid or Rebalance             |                 |                                                                       |
+  | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use fibonacci projections for afternoon price level targets.          |
+  | 13:30         | NY Post-Lunch Macro            | Raid or Rebalance             |                 |                                                                       |
+  | 14:00         | Afternoon Price Swing          |                               |                 | Larger price swing is likely to occur during 14:00 hour.              |
+  | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range    |                 | Use fibonacci projections for next day price level targets.           |
+  | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range    |                 | Use fibonacci projections for next day price level targets.           |
+  | 15:00 - 16:00 | NY Last Hour Macro 1           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
+  | 15:00 - 16:00 | NY Last Hour Macro 2           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
+  | 15:00 - 16:00 | NY Last Hour Macro 3           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
+  | 20:00 - 00:00 | Asian Range Kill Zone          | Asia trading session          |                 | Use fibonacci projections for next day price level targets.           |
+
+- Weekly Time Resolution
+
+  | Days(s)   | Related Concept(s)       | Purpose | Known Rules | Notes |
+  | --------- | ------------------------ | ------- | ----------- | ----- |
+  | Sunday    | Start of trading week    |         |             |       |
+  | Monday    | Set data points for week |         |             |       |
+  | Tuesday   | Weekly high or low       |         |             |       |
+  | Wednesday | Reversal or continuation |         |             |       |
+  | Thursday  | Reversal or continuation |         |             |       |
+  | Friday    | Reversal or continuation |         |             |       |
+  | Saturday  | Weekly trade review      |         |             |       |
+
+- Monthly Time Resolution
+
+  | Month(s)  | Related Concept(s)      | Purpose | Known Rules | Notes |
+  | --------- | ----------------------- | ------- | ----------- | ----- |
+  | January   |                         |         |             |       |
+  | February  |                         |         |             |       |
+  | March     |                         |         |             |       |
+  | April     | Equities Seasonal Shift |         |             |       |
+  | May       | Equities Seasonal Shift |         |             |       |
+  | June      |                         |         |             |       |
+  | July      |                         |         |             |       |
+  | August    |                         |         |             |       |
+  | September | Equities Seasonal Shift |         |             |       |
+  | October   | Equities Seasonal Shift |         |             |       |
+  | November  |                         |         |             |       |
+  | December  |                         |         |             |       |
+
+- Quarterly Time Resolution
+
+  | Quarters(s) | Related Concept(s) | Purpose | Known Rules | Notes |
+  | ----------- | ------------------ | ------- | ----------- | ----- |
+  | Q1          | Quarterly Shift    |         |             |       |
+  | Q2          | Quarterly Shift    |         |             |       |
+  | Q3          | Quarterly Shift    |         |             |       |
+  | Q4          | Quarterly Shift    |         |             |       |
+
+- Seasonal Time Resolution
+
+  | Seasons(s) | Related Concept(s) | Purpose | Known Rules | Notes |
+  | ---------- | ------------------ | ------- | ----------- | ----- |
+  | Spring     | Spring Shift       |         |             |       |
+  | Summer     | Summer Shift       |         |             |       |
+  | Fall       | Fall Shift         |         |             |       |
+  | Winter     | Winter Shift       |         |             |       |
+
+- IPDA Data Points
+
+  | Time frames(s) | Related Concept(s) | Purpose | Known Rules | Notes |
+  | -------------- | ------------------ | ------- | ----------- | ----- |
+  | - 20 Days      | Look back          |         |             |       |
+  | - 40 Days      | Look back          |         |             |       |
+  | - 60 Days      | Look back          |         |             |       |
+  | + 20 Days      | Projection         |         |             |       |
+  | + 40 Days      | Projection         |         |             |       |
+  | + 60 Days      | Projection         |         |             |       |
