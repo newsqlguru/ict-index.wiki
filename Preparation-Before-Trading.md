@@ -5,6 +5,7 @@
   - Completed before the trading session begins, reviewed during the trading session to ensure market alignment.
   - Review the checklist when a trade loss occurs.
   - Start with an empty or "naked" chart of price action at 15 minutes time resolution.
+
 ![image](https://user-images.githubusercontent.com/13722748/218113626-af2fbda2-bceb-4420-9b97-946d2734ccd5.png)
 
 #### Perform the following tasks:
