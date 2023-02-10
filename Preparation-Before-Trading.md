@@ -32,6 +32,7 @@
   - [ ] What projections overlap with POIs?
   - [ ] Is Order Flow bullish or bearish?
   - [ ] What phase of IPDA is price in, consolidation, expansion, retracement, or reversal?
+  - [ ] Is current price action aligned with time and price overall contexts defined by this checklist?
 
 ![image](https://user-images.githubusercontent.com/13722748/218113788-67b20d7b-84ec-429b-8800-b768618135b1.png)
 
