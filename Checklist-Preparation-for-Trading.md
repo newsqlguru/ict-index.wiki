@@ -1,4 +1,4 @@
-## Trade Preparation Checklist
+## Trade Preparation
   - Do not trade unless you can complete this list of tasks. Without this context trades will be lower probability and more like gambling.
 
 ### Before Trade Routine
