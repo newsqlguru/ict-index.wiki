@@ -38,7 +38,7 @@
   | 09:30         | NY Open Regular Session        | NY AM Session                 |                 |                                                                       |
   | 09:50 - 10:10 | NY AM Macro                    | Raid or Rebalance             |                 |                                                                       |
   | 10:00 - 12:00 | London Close Kill Zone         | End of London trading day     |                 |                                                                       |
-  | 10:50 - 11:10 | NY Pre-Lunch Macro             | Raid or Rebalance             |                 |                                                                       |
+  | 10:50 - 11:10 | NY Pre-Lunch Macro             | Raid or Rebalance             | Remaining Pool  |                                                                       |
   | 11:00         | Middle of London Close         | End of London trading day     | Risk off        |                                                                       |
   | 11:50 - 12:10 | NY Lunch Macro                 | Raid or Rebalance             |                 |                                                                       |
   | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use fibonacci projections for afternoon price level targets.          |
