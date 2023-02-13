@@ -47,8 +47,8 @@
   | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range    |                 | Use fibonacci projections for next day price level targets.           |
   | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range    |                 | Use fibonacci projections for next day price level targets.           |
   | 15:00 - 16:00 | NY Last Hour Macro 1           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
-  | 15:00 - 16:00 | NY Last Hour Macro 2           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
-  | 15:00 - 16:00 | NY Last Hour Macro 3           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
+  | 15:15 - 15:45 | NY Last Hour Macro 2           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
+  | 15:45 - 16:00 | NY Last Hour Macro 3           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
   | 20:00 - 00:00 | Asian Range Kill Zone          | Asia trading session          |                 | Use fibonacci projections for next day price level targets.           |
 
 - Weekly Time Resolution
