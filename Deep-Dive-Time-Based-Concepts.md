@@ -35,7 +35,6 @@
   | 02:00 - 05:00 | London Open Kill Zone          | Start of London trading day   | Daily High/Low  | Typically high or low of the day will be set by London Open           |
   | 07:00 - 10:00 | NY Open (Forex) Kill Zone      | NY AM Session                 |                 |                                                                       |
   | 08:30         | News Embargo Lifted            |                               |                 |                                                                       |
-
   | 08:30 - 11:00 | NY Open Kill Zone              | NY AM Session                 |                 |                                                                       |
   | 09:30         | NY Open Regular Session        | NY AM Session                 |                 |                                                                       |
   | 09:50 - 10:10 | NY AM Macro                    | Raid or Rebalance             |                 |                                                                       |
