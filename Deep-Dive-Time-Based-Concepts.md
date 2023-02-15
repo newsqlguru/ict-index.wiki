@@ -44,6 +44,7 @@
   | 11:50 - 12:10 | NY Lunch Macro                 | Raid or Rebalance             |                 |                                                                       |
   | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use fibonacci projections for afternoon price level targets.          |
   | 13:30         | NY Post-Lunch Macro            | Raid or Rebalance             |                 |                                                                       |
+  | 13:30 - 16:00 | NY PM Kill Zone         | NY Afternoon Session |                 |                                                                       |
   | 14:00         | NY PM Macro          |           Raid or Rebalance                       |                 | Watch for PD Array Inversion |
   | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range    |                 | Use fibonacci projections for next day price level targets.           |
   | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range    |                 | Use fibonacci projections for next day price level targets.           |
