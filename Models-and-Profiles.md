@@ -19,6 +19,7 @@
 ![ICT-Model2-11082022](https://user-images.githubusercontent.com/13722748/219113579-3321e199-ff67-438a-a892-f6838cf23a6d.png)
 ![ICT-Model3-11082022](https://user-images.githubusercontent.com/13722748/219113597-aaff54d7-5de8-4eba-8b20-b76ca56c4c40.png)
 ![ICT-Model4-11082022](https://user-images.githubusercontent.com/13722748/219113581-0664d010-dcea-4e1b-b01e-c4133a8e3f14.png)
+![ICT-Model5-02152023](https://user-images.githubusercontent.com/13722748/219119047-1ddee4f2-1067-461c-8412-98b93e3ffad0.jpg)
 
 ---
 ![ICT-BearishModelCheckList-11082022](https://user-images.githubusercontent.com/13722748/219113582-f127763a-c42d-4a87-998e-775611ccf9ce.png)
