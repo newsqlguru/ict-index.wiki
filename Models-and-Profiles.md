@@ -9,8 +9,10 @@
 ---
 ![ict-seek-and-destroy-12062022](https://user-images.githubusercontent.com/13722748/219113308-2684e740-878c-426f-80e8-bc373ffb5664.jpg)
 ---
-![ICT-MM-Sell-Model-Example](https://user-images.githubusercontent.com/13722748/219113345-d3b4f7bc-9e99-4d6c-a822-f33fa66c0d5a.jpg)
-![ICT-MM-Buy-Model-Example](https://user-images.githubusercontent.com/13722748/219113394-38a0d2a6-42da-4f7f-898d-ccad56ac7bfb.jpg)
+
+![ict-market-maker-profile-sell-model-02152023](https://user-images.githubusercontent.com/13722748/219131589-21ca036c-1278-4ab7-88e6-f61b7da335ec.jpg)
+![ict-market-maker-profile-buy-model-02152023](https://user-images.githubusercontent.com/13722748/219131593-098c9f18-92ee-4302-ac9e-079c1ce10d02.jpg)
+
 ---
 ![ICT-PremiumArraysDetermineFuturePriceAction-11082022](https://user-images.githubusercontent.com/13722748/219113480-e9250652-b26b-4b3a-8b11-e5f51774f613.png)
 ![ICT_PDArrayMatrix-11082022](https://user-images.githubusercontent.com/13722748/219113483-9db023f1-9b8d-4ba9-b0f4-58f6043f74b6.jpg)
