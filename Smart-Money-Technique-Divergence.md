@@ -23,7 +23,7 @@
     - i.e. SMT Divergence is detected after price as moved above higher highs or below lower lows at key levels, during an Smart Money Reversal (SMR) within a Market Maker Buy/Sell Model.
 
 - Index Divergence
-  - Compare NQ, YM, ES for price divergence.
+  - Compare NQ, YM, ES, & DXY for price divergence.
 
 - Between 05:00-09:30 EST.
   - Compare relative highs and lows.
