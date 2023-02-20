@@ -1,4 +1,3 @@
-
 ## ICT Concepts are Based on Time and Price
 
 - Of the two variables, time is the more important, and can be thought of as Time then Price.
@@ -28,45 +27,48 @@
 
 - Daily Time Resolution
 
-  | Hour(s)       | Related Concept(s)             | Purpose                       | Known Rules     | Notes                                                                 |
-  | ------------- | ------------------------------ | ----------------------------- | --------------- | --------------------------------------------------------------------- |
-  | 00:00         | Midnight Open                  | Start of IPDA trading day     | Reset of IPDA   | The algorithm resets for the next day at midnight NY time.            |
-  | 00:00 - 02:00 | Consolidation Range Projection | Projection range for next day |                 |                                                                       |
-  | 02:00 - 05:00 | London Open Kill Zone          | Start of London regular trading hours   | Daily High/Low  | Typically high or low of the day will be set by London Open           |
-  | 07:00 - 10:00 | NY Open Kill Zone      | NY AM Session                 |                 |                                                                       |
-  | 08:30         | News Embargo Lifted            |                               |                 |                                                                       |
-  | 08:30 - 11:00 | NY Session             | NY AM Session                 |                 |                                                                       |
-  | 09:30         | NY Open Regular Trading Hours        | NY AM Session                 |                 |                                                                       |
-  | 09:50 - 10:10 | NY AM Macro                    | Raid or Rebalance             |                 |                                                                       |
-  | 10:00         | Start of London Close | End of London regular trading hours     |                 |                                                                       |
-  | 10:50 - 11:10 | NY Pre-Lunch Macro             | Raid or Rebalance             | Remaining Pool  |                                                                       |
-  | 11:00         | Middle of London Close | End of London regular trading hours     | Risk off        |                                                                       |
-  | 11:50 - 12:10 | NY Lunch Macro                 | Raid or Rebalance             |                 |                                                                       |
-  | 12:00         | End of London Close | End of London regular trading hours     |                 |                                                                       |
-  | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use Fibonacci projections for afternoon price level targets.          |
-  | 13:30         | NY Post-Lunch Macro            | Raid or Rebalance             |                 |                                                                       |
-  | 13:30 - 16:00 | NY PM Kill Zone         | NY Afternoon Session |                 |                                                                       |
-  | 14:00         | NY PM Macro          |           Raid or Rebalance                       |                 | Watch for PD Array Inversion |
-  | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range    |                 | Use Fibonacci projections for next day price level targets.           |
-  | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range    |                 | Use Fibonacci projections for next day price level targets.           |
-  | 15:00 - 16:00 | NY Last Hour Macro 1           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
-  | 15:15 - 15:45 | NY Last Hour Macro 2           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
-  | 15:45 - 16:00 | NY Last Hour Macro 3           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
-  | 17:00 - 18:00 | New Day Opening Gap (NDOG) | Daily Futures Maintenance Hour    | 17:00 Close to 18:00 Open  | |
-  | 20:00 - 00:00 | Asian Range Kill Zone          | Asia trading session          |                 | Use Fibonacci projections for next day price level targets.           |
+  | Hour(s)       | Related Concept(s)             | Purpose                               | Known Rules               | Notes                                                                 |
+  | ------------- | ------------------------------ | ------------------------------------- | ------------------------- | --------------------------------------------------------------------- |
+  | 00:00         | Midnight Open                  | Start of IPDA trading day             | Reset of IPDA             | The algorithm resets for the next day at midnight NY time.            |
+  | 00:00 - 02:00 | Consolidation Range Projection | Projection range for next day         |                           |                                                                       |
+  | 02:00 - 05:00 | London Open Kill Zone          | Start of London regular trading hours | Daily High/Low            | Typically high or low of the day will be set by London Open           |
+  | 07:00         | Start of NY Open Kill Zone     | NY AM Session                         |                           |                                                                       |
+  | 08:30         | News Embargo Lifted            | Market Driver Events                  | Risk Off                  | Typically a volatile point in time, wait for setup after event occurs.|
+  | 08:30         | Start of NY AM Session         | NY AM Trading Session                 |                           |                                                                       |
+  | 09:30         | NY Open Regular Trading Hours  | NY AM Session                         |                           |                                                                       |
+  | 09:50 - 10:10 | NY AM Macro                    | Liquidity Raid or Reprice Imbalance   |                           |                                                                       |
+  | 10:00         | End of NY Open Kill Zone       | NY AM Session                         |                           |                                                                       |
+  | 10:00         | Start of London Close          | End of London regular trading hours   |                           |                                                                       |
+  | 10:50 - 11:10 | NY Pre-Lunch Macro             | Liquidity Raid or Reprice Imbalance   | Remaining Pool            |                                                                       |
+  | 11:00         | End of NY AM Session           | NY AM Trading Session                 |                           |                                                                       |
+  | 11:00         | Middle of London Close         | End of London regular trading hours   | Risk off                  |                                                                       |
+  | 11:50 - 12:10 | NY Lunch Macro                 | Liquidity Raid or Reprice Imbalance   |                           |                                                                       |
+  | 12:00         | End of London Close            | End of London regular trading hours   |                           |                                                                       |
+  | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection          | Exit trades               | Use Fibonacci projections for afternoon price level targets.          |
+  | 13:30         | NY Post-Lunch Macro            | Liquidity Raid or Reprice Imbalance   |                           |                                                                       |
+  | 13:30         | Start of NY PM Kill Zone       | NY Afternoon Trading Session          |                           |                                                                       |
+  | 14:00         | NY PM Macro                    | Liquidity Raid or Reprice Imbalance   |                           | Watch for PD Array Inversion                                          |
+  | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range            |                           | Use Fibonacci projections for next day price level targets.           |
+  | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range            |                           | Use Fibonacci projections for next day price level targets.           |
+  | 15:00 - 16:00 | NY Last Hour Macro 1           | Liquidity Raid or Reprice Imbalance   | 1 of 3 will run           | One of three will always run, two or all three will run occasionally. |
+  | 15:15 - 15:45 | NY Last Hour Macro 2           | Liquidity Raid or Reprice Imbalance   | 1 of 3 will run           | One of three will always run, two or all three will run occasionally. |
+  | 15:45 - 16:00 | NY Last Hour Macro 3           | Liquidity Raid or Reprice Imbalance   | 1 of 3 will run           | One of three will always run, two or all three will run occasionally. |
+  | 16:00         | End of NY PM Kill Zone         | NY Afternoon Trading Session          |                           |                                                                       |
+  | 17:00 - 18:00 | New Day Opening Gap (NDOG)     | Daily Futures Maintenance Hour        | 17:00 Close to 18:00 Open |                                                                       |
+  | 20:00 - 00:00 | Asian Range Kill Zone          | Asia trading session                  |                           | Use Fibonacci projections for next day price level targets.           |
 
 - Weekly Time Resolution
 
-  | Days(s)   | Related Concept(s)       | Purpose | Known Rules | Notes |
-  | --------- | ------------------------ | ------- | ----------- | ----- |
-  | New Week Opening Gap (NWOG) | Opening Gaps | | Friday 17:00 Close to Sunday 18:00 Open | |
-  | Sunday    | Start of trading week    |         |             |       |
-  | Monday    | Set data points for week |         |             |       |
-  | Tuesday   | Weekly high or low       |         |             |       |
-  | Wednesday | Reversal or continuation |         |             |       |
-  | Thursday  | Reversal or continuation |         |             |       |
-  | Friday    | Reversal or continuation |         |             |       |
-  | Saturday  | Weekly trade review      |         |             |       |
+  | Days(s)                     | Related Concept(s)       | Purpose | Known Rules                             | Notes |
+  | --------------------------- | ------------------------ | ------- | --------------------------------------- | ----- |
+  | New Week Opening Gap (NWOG) | Opening Gaps             |         | Friday 17:00 Close to Sunday 18:00 Open |       |
+  | Sunday                      | Start of trading week    |         |                                         |       |
+  | Monday                      | Set data points for week |         |                                         |       |
+  | Tuesday                     | Weekly high or low       |         |                                         |       |
+  | Wednesday                   | Reversal or continuation |         |                                         |       |
+  | Thursday                    | Reversal or continuation |         |                                         |       |
+  | Friday                      | Reversal or continuation |         |                                         |       |
+  | Saturday                    | Weekly trade review      |         |                                         |       |
 
 - Monthly Time Resolution
 
@@ -113,3 +115,4 @@
   | + 20 Days      | Projection         |         |             |       |
   | + 40 Days      | Projection         |         |             |       |
   | + 60 Days      | Projection         |         |             |       |
+
