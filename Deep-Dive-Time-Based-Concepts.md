@@ -42,21 +42,23 @@
   | 10:50 - 11:10 | NY Pre-Lunch Macro             | Raid or Rebalance             | Remaining Pool  |                                                                       |
   | 11:00         | Middle of London Close         | End of London trading day     | Risk off        |                                                                       |
   | 11:50 - 12:10 | NY Lunch Macro                 | Raid or Rebalance             |                 |                                                                       |
-  | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use fibonacci projections for afternoon price level targets.          |
+  | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use Fibonacci projections for afternoon price level targets.          |
   | 13:30         | NY Post-Lunch Macro            | Raid or Rebalance             |                 |                                                                       |
   | 13:30 - 16:00 | NY PM Kill Zone         | NY Afternoon Session |                 |                                                                       |
   | 14:00         | NY PM Macro          |           Raid or Rebalance                       |                 | Watch for PD Array Inversion |
-  | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range    |                 | Use fibonacci projections for next day price level targets.           |
-  | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range    |                 | Use fibonacci projections for next day price level targets.           |
+  | 14:00 - 20:00 | CBDR                           | Central Bank Dealing Range    |                 | Use Fibonacci projections for next day price level targets.           |
+  | 14:00 - 00:00 | Flout                          | CBDR + AR Projection Range    |                 | Use Fibonacci projections for next day price level targets.           |
   | 15:00 - 16:00 | NY Last Hour Macro 1           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
   | 15:15 - 15:45 | NY Last Hour Macro 2           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
   | 15:45 - 16:00 | NY Last Hour Macro 3           | Raid or Rebalance             | 1 of 3 will run | One of three will always run, two or all three will run occasionally. |
-  | 20:00 - 00:00 | Asian Range Kill Zone          | Asia trading session          |                 | Use fibonacci projections for next day price level targets.           |
+  | 17:00 - 18:00 | New Day Opening Gap (NDOG) | Daily Futures Maintenance Hour    | 17:00 Close to 18:00 Open  | |
+  | 20:00 - 00:00 | Asian Range Kill Zone          | Asia trading session          |                 | Use Fibonacci projections for next day price level targets.           |
 
 - Weekly Time Resolution
 
   | Days(s)   | Related Concept(s)       | Purpose | Known Rules | Notes |
   | --------- | ------------------------ | ------- | ----------- | ----- |
+  | New Week Opening Gap (NWOG) | Opening Gaps | | Friday 17:00 Close to Sunday 18:00 Open | |
   | Sunday    | Start of trading week    |         |             |       |
   | Monday    | Set data points for week |         |             |       |
   | Tuesday   | Weekly high or low       |         |             |       |
