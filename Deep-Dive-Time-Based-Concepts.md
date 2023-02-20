@@ -32,16 +32,17 @@
   | ------------- | ------------------------------ | ----------------------------- | --------------- | --------------------------------------------------------------------- |
   | 00:00         | Midnight Open                  | Start of IPDA trading day     | Reset of IPDA   | The algorithm resets for the next day at midnight NY time.            |
   | 00:00 - 02:00 | Consolidation Range Projection | Projection range for next day |                 |                                                                       |
-  | 02:00 - 05:00 | London Open Kill Zone          | Start of London trading day   | Daily High/Low  | Typically high or low of the day will be set by London Open           |
+  | 02:00 - 05:00 | London Open Kill Zone          | Start of London regular trading hours   | Daily High/Low  | Typically high or low of the day will be set by London Open           |
   | 07:00 - 10:00 | NY Open Kill Zone      | NY AM Session                 |                 |                                                                       |
   | 08:30         | News Embargo Lifted            |                               |                 |                                                                       |
   | 08:30 - 11:00 | NY Session             | NY AM Session                 |                 |                                                                       |
   | 09:30         | NY Open Regular Trading Hours        | NY AM Session                 |                 |                                                                       |
   | 09:50 - 10:10 | NY AM Macro                    | Raid or Rebalance             |                 |                                                                       |
-  | 10:00 - 12:00 | London Close Kill Zone         | End of London trading day     |                 |                                                                       |
+  | 10:00         | Start of London Close | End of London regular trading hours     |                 |                                                                       |
   | 10:50 - 11:10 | NY Pre-Lunch Macro             | Raid or Rebalance             | Remaining Pool  |                                                                       |
-  | 11:00         | Middle of London Close         | End of London trading day     | Risk off        |                                                                       |
+  | 11:00         | Middle of London Close | End of London regular trading hours     | Risk off        |                                                                       |
   | 11:50 - 12:10 | NY Lunch Macro                 | Raid or Rebalance             |                 |                                                                       |
+  | 12:00         | End of London Close | End of London regular trading hours     |                 |                                                                       |
   | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection  | Exit trades     | Use Fibonacci projections for afternoon price level targets.          |
   | 13:30         | NY Post-Lunch Macro            | Raid or Rebalance             |                 |                                                                       |
   | 13:30 - 16:00 | NY PM Kill Zone         | NY Afternoon Session |                 |                                                                       |
