@@ -1,7 +1,7 @@
-### ICT Mentorship Core Content - Month 09 - ICT Day Trade Routine
+## ICT Mentorship Core Content - Month 09 - ICT Day Trade Routine
 - https://www.youtube.com/watch?v=cqf8nH54bb8&t=3453
 
-- [ ] ICT Day Trading Daily Routine
+### ICT Day Trading Daily Routine
 - [ ] Determine The Economic Calendar Impact for Today
 - [ ] Narrow Focus to Kill Zone News Releases High/Medium Impact
 - [ ] Determine Daily Institutional Order Flow of DXY
