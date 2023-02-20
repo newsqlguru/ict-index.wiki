@@ -36,6 +36,8 @@
   | 08:30         | News Embargo Lifted            | Market Driver Events                  | Risk Off                  | Typically a volatile point in time, wait for setup after event occurs.|
   | 08:30         | Start of NY AM Session         | NY AM Trading Session                 |                           |                                                                       |
   | 09:30         | NY Open Regular Trading Hours  | NY AM Session                         |                           |                                                                       |
+  | 09:30         | Opening Gap | Note RTH Open and Previous Session Close                        |                           |                                                                       |
+  | 09:30 - 10:00 | Opening Range                  | Observe PA for willingness return to previous session close                          |                           |                                                                       |
   | 09:50 - 10:10 | NY AM Macro                    | Liquidity Raid or Reprice Imbalance   |                           |                                                                       |
   | 10:00         | End of NY Open Kill Zone       | NY AM Session                         |                           |                                                                       |
   | 10:00         | Start of London Close          | End of London regular trading hours   |                           |                                                                       |
