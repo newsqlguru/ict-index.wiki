@@ -40,9 +40,9 @@
         - The algo recognizes the change in the state of delivery and switches program of offered price 
         delivery.
         
-        - When the algo is in the buy program is is seeking (attacking) Buy Stops and offering buy side liquidity.
+          - When the algo is in the buy program is is seeking (attacking) Buy Stops and offering buy side liquidity.
         
-        - When the algo is in the sell program is is seeking (attacking) Sell Stops and offering sell side liquidity.
+          - When the algo is in the sell program is is seeking (attacking) Sell Stops and offering sell side liquidity.
 
 
   - https://www.youtube.com/watch?v=nQfHZ2DEJ8c&t=1879
