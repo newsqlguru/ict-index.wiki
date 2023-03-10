@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/13722748/218113626-af2fbda2-bceb-4420-9b97-946d2734ccd5.png)
 
 #### Perform the following tasks:
-  - [ ] Mark Midnight with a Vertical Line. 
+  - [ ] Mark Midnight with a Vertical Line(s). 
   - [ ] Mark Midnight Open Price with a Horizontal Line.
   - [ ] Mark SSL 3 levels
   - [ ] Mark BSL 3 levels
