@@ -37,7 +37,10 @@
 ---
 ![ICT_TypesOfImbalances-11082022](https://user-images.githubusercontent.com/13722748/219113595-b368ee7f-7f32-4e45-8b2a-87e1d9665512.jpg)
 ---
+https://twitter.com/Jerry78071254/status/1422257331514003461
 ![image](https://user-images.githubusercontent.com/13722748/224556867-e82bdee5-1c43-4757-816b-fd521bb145cf.png)
+![image](https://user-images.githubusercontent.com/13722748/224557370-8c323204-8ac0-4a62-a7ed-21fa50c1cc5f.png)
+---
 
 http://time-price-research-astrofin.blogspot.com/2022/07/daily-and-weekly-market-maker-cycle-ict.html
 ![image](https://user-images.githubusercontent.com/13722748/224556992-d8c8c6a1-5835-4083-b795-b38700b0d0b2.png)
