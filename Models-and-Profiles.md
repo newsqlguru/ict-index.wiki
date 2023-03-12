@@ -36,4 +36,18 @@
 ![ICT_BreakerBlocks-11082022](https://user-images.githubusercontent.com/13722748/219113591-b8314d99-791e-4a3f-84f7-4d435d2b4542.jpg)
 ---
 ![ICT_TypesOfImbalances-11082022](https://user-images.githubusercontent.com/13722748/219113595-b368ee7f-7f32-4e45-8b2a-87e1d9665512.jpg)
+---
+![image](https://user-images.githubusercontent.com/13722748/224556867-e82bdee5-1c43-4757-816b-fd521bb145cf.png)
+
+http://time-price-research-astrofin.blogspot.com/2022/07/daily-and-weekly-market-maker-cycle-ict.html
+![image](https://user-images.githubusercontent.com/13722748/224556992-d8c8c6a1-5835-4083-b795-b38700b0d0b2.png)
+![image](https://user-images.githubusercontent.com/13722748/224557012-2b39aa1e-62f7-4d5b-9c77-a77deab730c8.png)
+![image](https://user-images.githubusercontent.com/13722748/224557022-89af48c8-bcb1-4a8e-abeb-692e4673e0b1.png)
+![image](https://user-images.githubusercontent.com/13722748/224557035-870f5106-55b9-485d-b911-1f74de550a94.png)
+![image](https://user-images.githubusercontent.com/13722748/224557051-a9e20bf6-19b7-4b31-b315-39f58c5ac034.png)
+![image](https://user-images.githubusercontent.com/13722748/224557070-b5a28971-2263-428e-b342-8329bc393b64.png)
+![image](https://user-images.githubusercontent.com/13722748/224557094-4e010d53-caed-48b9-b6e3-4358561c6828.png)
+
+
+
 
