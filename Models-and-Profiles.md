@@ -51,6 +51,31 @@ http://time-price-research-astrofin.blogspot.com/2022/07/daily-and-weekly-market
 ![image](https://user-images.githubusercontent.com/13722748/224557070-b5a28971-2263-428e-b342-8329bc393b64.png)
 ![image](https://user-images.githubusercontent.com/13722748/224557094-4e010d53-caed-48b9-b6e3-4358561c6828.png)
 
+---
+https://twitter.com/_humbledfrnz/status/1558463583964766218
+![image](https://user-images.githubusercontent.com/13722748/224560397-b26b0dc6-d395-4c86-a51b-dc09b5894cb3.png)
+![image](https://user-images.githubusercontent.com/13722748/224560413-abee986a-0809-4796-8eb0-fc6222ea175e.png)
+![image](https://user-images.githubusercontent.com/13722748/224560419-104b7a04-f1c9-42c2-a38c-56c362a84538.png)
+![image](https://user-images.githubusercontent.com/13722748/224560442-8761a8d5-bbe7-4bff-b0d8-3d548ba2b4d7.png)
+![image](https://user-images.githubusercontent.com/13722748/224560453-62e7e005-b45e-4115-86df-de1fff6ec881.png)
+![image](https://user-images.githubusercontent.com/13722748/224560468-cab87426-78c2-490d-a4f6-acff424f9337.png)
+- Added notes/ insights:
+- London buys should be below midnight ny time 
+- London sells should be above midnight ny time 
+- if you missed setup, don't chase it, study it instead as if you're trading it
+- assume risks, take partials
+- You are possible, You are Capable, You can do it
+
+---
+
+https://twitter.com/_humbldfrnz/status/1553938068117131264
+![image](https://user-images.githubusercontent.com/13722748/224560542-b1148b68-edab-49f9-8393-4f8453d96642.png)
+![image](https://user-images.githubusercontent.com/13722748/224560546-62dc047a-3cc4-41ec-afd0-3760e632f717.png)
+
+
+
+
+
 
 
 
