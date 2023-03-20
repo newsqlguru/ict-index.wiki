@@ -74,6 +74,11 @@ https://twitter.com/_humbldfrnz/status/1553938068117131264
 
 
 
+---
+https://twitter.com/I_Am_The_ICT/status/1637562137097773059
+![image](https://user-images.githubusercontent.com/13722748/226470355-14931a5d-3398-486b-8693-51956736df5e.png)
+![image](https://user-images.githubusercontent.com/13722748/226470630-b983d049-7081-4b88-ae86-9b2e878a8556.png)
+![image](https://user-images.githubusercontent.com/13722748/226470785-caaf58d3-f0da-494a-969f-4bfcc3acfe29.png)
 
 
 
