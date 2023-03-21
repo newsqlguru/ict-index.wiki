@@ -81,6 +81,5 @@ https://twitter.com/I_Am_The_ICT/status/1637562137097773059
 ![image](https://user-images.githubusercontent.com/13722748/226470785-caaf58d3-f0da-494a-969f-4bfcc3acfe29.png)
 
 
-
-
-
+---
+https://tall-mind-dec.notion.site/Models-d93265f2cb1b4ad9981a92eb7790c358
