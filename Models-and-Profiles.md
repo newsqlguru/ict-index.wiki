@@ -87,3 +87,17 @@ https://tall-mind-dec.notion.site/Models-d93265f2cb1b4ad9981a92eb7790c358
 ---
 
 ![image](https://user-images.githubusercontent.com/13722748/227197418-bf8cf561-47e3-4867-b84e-65e9f773acff.png)
+
+---
+
+![image](https://user-images.githubusercontent.com/13722748/227239986-ba500b5f-f0f0-482c-b9f0-38466bd50757.png)
+![image](https://user-images.githubusercontent.com/13722748/227240622-c8b192d9-0d9c-4d82-853b-64b89ac63f0d.png)
+![image](https://user-images.githubusercontent.com/13722748/227240677-4d13af62-e871-4707-ae7d-8799349775d0.png)
+
+![image](https://user-images.githubusercontent.com/13722748/227240957-e029a625-a526-4ce2-af65-2716da46fc49.png)
+![image](https://user-images.githubusercontent.com/13722748/227241067-8e48ea03-ac9b-4885-b7e5-634fce71b6de.png)
+
+
+
+---
+![image](https://user-images.githubusercontent.com/13722748/227240442-ce8c4984-d004-4615-94d1-cf463868ae45.png)
