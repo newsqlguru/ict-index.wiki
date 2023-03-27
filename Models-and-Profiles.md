@@ -110,4 +110,3 @@ https://tall-mind-dec.notion.site/Models-d93265f2cb1b4ad9981a92eb7790c358
 
 ---
 
-![image](https://user-images.githubusercontent.com/13722748/227929054-f8bf8fbb-bf6a-497b-a4e7-9303b7f0c229.png)
