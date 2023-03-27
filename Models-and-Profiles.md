@@ -86,7 +86,8 @@ https://tall-mind-dec.notion.site/Models-d93265f2cb1b4ad9981a92eb7790c358
 
 ---
 
-![image](https://user-images.githubusercontent.com/13722748/227197418-bf8cf561-47e3-4867-b84e-65e9f773acff.png)
+![image](https://user-images.githubusercontent.com/13722748/227920967-3bf8dfc3-1a83-4c7e-adda-7a79d0858f03.png)
+
 
 ---
 
