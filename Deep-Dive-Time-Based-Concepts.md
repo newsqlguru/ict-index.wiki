@@ -25,6 +25,9 @@
   - Seasonal
   - IPDA Data Points (Look back and Projections)
 
+- See Macro Deep Dive page for reference to specific macros.
+  - https://github.com/newsqlguru/ict-index/wiki/Deep-Dive-Macros
+
 - Daily Time Resolution
 
   | Hour(s)       | Related Concept(s)             | Purpose                               | Known Rules               | Notes                                                                 |
@@ -44,7 +47,6 @@
   | 10:50 - 11:10 | NY Pre-Lunch Macro             | Liquidity Raid or Reprice Imbalance   | Remaining Pool            |                                                                       |
   | 11:00         | End of NY AM Session           | NY AM Trading Session                 |                           |                                                                       |
   | 11:00         | Middle of London Close         | End of London regular trading hours   | Risk off                  |                                                                       |
-  | 11:50 - 12:10 | NY Lunch Macro                 | Liquidity Raid or Reprice Imbalance   |                           |                                                                       |
   | 12:00         | End of London Close            | End of London regular trading hours   |                           |                                                                       |
   | 12:00 - 13:00 | NY Lunch                       | Consolidation and projection          | Exit trades               | Use Fibonacci projections for afternoon price level targets.          |
   | 13:30         | NY Post-Lunch Macro            | Liquidity Raid or Reprice Imbalance   |                           |                                                                       |
