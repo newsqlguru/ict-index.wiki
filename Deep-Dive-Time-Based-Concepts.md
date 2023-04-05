@@ -3,6 +3,18 @@
 - Of the two variables, time is the more important, and can be thought of as Time then Price.
 - Time is the first factor traders should consider when making trade decisions.
 
+- https://www.youtube.com/watch?v=9_qyz3TNcJU&t=1075s
+- We look at price with the understanding of the Market Efficiency Paradigm.
+- We understand the market from the perspective of Smart Money, we look at the market from a basis of liquidity, balance, and rebalance, that's it.  
+
+- There are four elements of price.
+  - Buy Side Liquidity Run.
+  - Sell Side Liquidity Run.
+  - Run to balance an inefficiency.
+  - Run to create an inefficiency.
+- The fifth element is Time. 
+
+
 ### Many of the concepts taught by ICT rely on time as the primary aspect of the concept.
 
 - It is important to remember time is fractal and concepts are applied on multiple time frames.
