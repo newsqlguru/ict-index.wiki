@@ -25,7 +25,7 @@
   - Seasonal
   - IPDA Data Points (Look back and Projections)
 
-- See Macro Deep Dive page for reference to specific macros.
+- See Deep Dive Macro wiki for reference to specific macros.
   - https://github.com/newsqlguru/ict-index/wiki/Deep-Dive-Macros
 
 - Daily Time Resolution
