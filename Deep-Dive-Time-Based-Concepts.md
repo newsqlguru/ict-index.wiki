@@ -3,6 +3,8 @@
 - Of the two variables, time is the more important, and can be thought of as Time then Price.
 - Time is the first factor traders should consider when making trade decisions.
 
+---
+
 - https://www.youtube.com/watch?v=9_qyz3TNcJU&t=1075s
 - We look at price with the understanding of the Market Efficiency Paradigm.
 - We understand the market from the perspective of Smart Money, we look at the market from a basis of liquidity, balance, and rebalance, that's it.  
@@ -14,6 +16,7 @@
   - Run to create an inefficiency.
 - The fifth element is Time. 
 
+---
 
 ### Many of the concepts taught by ICT rely on time as the primary aspect of the concept.
 
@@ -26,6 +29,8 @@
   - Monthly Bias is based on Order Flow on a Monthly time frame.
   - Seasonality is based on Quarterly Market Shifts.
 
+---
+
 - All times are NY Time, Eastern US Time Zone.
 
 - This page documents known concepts based on time resolution including the following resolutions.
@@ -37,8 +42,12 @@
   - Seasonal
   - IPDA Data Points (Look back and Projections)
 
+---
+
 - See Deep Dive Macro wiki for reference to specific macros.
   - https://github.com/newsqlguru/ict-index/wiki/Deep-Dive-Macros
+
+---
 
 - Daily Time Resolution
 
