@@ -27,7 +27,7 @@
 |                  |               | Will run on liquidity that has not been engaged.                                                 | https://www.youtube.com/watch?v=ALMsQytQ1fg&t=11166s |
 | Lunch            | 12:00-13:00   | Take morning session stops.                                                                      | https://www.youtube.com/watch?v=7RiUUCqQ3SY&t=3195s  |
 |                  |               | Lunch hour can be a pause and continuation, reversal, or chop                                    | https://www.youtube.com/watch?v=ALMsQytQ1fg&t=11166s |
-| Post Lunch       | 13:30         | Macro runs at 13:30, creates price movement.                                                     | https://www.youtube.com/watch?v=G8-z91acgG4&t=1704s  |
+| Post Lunch       | 13:30         | Macro runs at 13:30, creates price movement.                                                     | https://www.youtube.com/watch?v=N29ZJ-o31xs&t=1956s  |
 | Two O'Clock      | 13:50-14:10   | Run on liquidity or inefficiency. Reference to "Lots of macros in the algorithm".                | https://www.youtube.com/watch?v=QKvjPltjsqU&t=2177s  |
 | Last Hour        | 15:00-16:00   | 3 specific macros can run, not always 3, usually 2, and always 1 execute.                        | https://www.youtube.com/watch?v=ALMsQytQ1fg&t=11800s |
 |                  | 15:00-16:00   | Creates setup for trade.                                                                         | https://www.youtube.com/watch?v=yFpHbBnsK_c&t=4397s  |
