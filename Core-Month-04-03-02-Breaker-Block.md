@@ -53,3 +53,14 @@
   - Find 10 occurrences in past price action and log them in your trade journal.
   - Extra credit if found on multiple time frames.
 ***
+
+![image](https://user-images.githubusercontent.com/13722748/233797794-ee3f0977-85cd-4a61-8b6e-407a57780153.png)
+
+***
+
+![image](https://user-images.githubusercontent.com/13722748/233797816-55d7287d-75f4-4a2d-a87e-a994ebab2111.png)
+
+***
+
+![image](https://user-images.githubusercontent.com/13722748/233797830-3a69c885-11eb-4377-9829-0e9a0b22a5b6.png)
+
