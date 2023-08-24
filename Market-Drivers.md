@@ -2,7 +2,7 @@ Tools for Identifying Market Drivers and Higher Time Frame Market Conditions
 - There are external forces that drive market conditions and affect the delivery of price.
 - Economic News 
 - Interest Rates
-- Indices and Commodities have Seasonal Drivers (Seasonality) as well
+- Indices and Commodities have Seasonal Drivers (Seasonality)
 - Intermarket Correlation
 
 Economic Calendar
