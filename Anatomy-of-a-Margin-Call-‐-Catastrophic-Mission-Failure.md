@@ -14,3 +14,16 @@
   * Increase risk by adding leverage to make up for losses.
 * **Mission Failure**
   * Watch your account drain as price continues to move against your position.
+
+---
+
+## Preventing a catastrophic failure in a trading system
+
+  * **Define rules** and stick to them
+  * **Introduce the idea of friction** into trading rules to flatten the drawdown curve
+    * **Leverage**, cut risk by 50% on each loss or after 8 wins in row. Once loss is recovered, increase risk by 25% until back at full risk of max 2% of portfolio.
+    * **Time**, pick set times (sessions) to trade, additionally set a max number of trade losses per session.
+    * **Setup validation**, increase the validation needed to enter a trade on every loss in a session.
+      * If the entry setup is an OB forming after a Liquidity Raid, before entry and the trade is a loss.
+      * Next entry requires Liquidity Raid + OB + Intermediate Swing High/Low + Retracement to OB, before entry, if a loss occurs.
+      * Next trade requires all of the above and price moving in the direction of the trade before entry.
