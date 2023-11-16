@@ -124,3 +124,7 @@ https://tall-mind-dec.notion.site/Models-d93265f2cb1b4ad9981a92eb7790c358
 
 ![image](https://user-images.githubusercontent.com/13722748/228015551-fb863934-240d-4006-80f2-f44675d125ed.png)
 
+
+![image](https://github.com/newsqlguru/ict-index/assets/13722748/9bfa52a5-fa72-4bc4-872a-9b2324943ee8)
+
+
