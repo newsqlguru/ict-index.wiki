@@ -1,4 +1,4 @@
-This page captures a paper trade in detail from NFP Friday on 06-07-2024 along with a stream of consciousness of my thoughts during the trade. This is not financial advice is based on my opinion I'm not a professional or licensed to give financial advice.
+This page captures a paper trade in detail from NFP Friday on 06-07-2024 along with a stream of consciousness of my thoughts during the trade. This is not financial advice, the content is based on my opinion I'm not a professional or licensed to give financial advice any risk you take is on you.
 
 The objective of this content is to show trading logic for entry, management, and exit.
 NFP is a very volatile news event, I don't day trade around this event due the volatility and wait for the event to create a range and take high probability points of interest before executing trades.
